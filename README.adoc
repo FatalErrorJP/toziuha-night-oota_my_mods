@@ -7,29 +7,48 @@
 :source-highlighter: highlightjs
 
 == これはなに？
-自作のToziuha Night: Order of the AlchemistsのModのソースコード置き場です。 +
-各Modの最新版はSteam Workshopにて公開しているので、そこからサブスクライブしてください。 +
-https://steamcommunity.com/profiles/76561199152309881/myworkshopfiles/?appid=2112750
+自作のToziuha Night: Order of the Alchemists向けModのソースコードおよびサンプル置き場です。 +
+Steam Workshop公開Modの最新版は、以下のページからサブスクライブして利用してください。
 
-[cols="1,12,7" grid=all options="autowidth"]
+* https://steamcommunity.com/profiles/76561199152309881/myworkshopfiles/?appid=2112750[Steam Workshop(fatal_errorjp)]
+
+[cols="1,8,7,10" grid=all options="autowidth"]
 .対象のMod一覧
 |===
-| No              | Mod名                       | フォルダ
+| No | Mod名 | フォルダ | 備考
 
-| {counter:index} | Replaces JP font with Mgen+ | japanese_font_mgenplus
-| {counter:index} | Auto Sort Menus             | sort_menus
+| {counter:index}
+| Replaces JP font with Mgen+
+| link:japanese_font_mgenplus/README.adoc[japanese_font_mgenplus]
+| Steam Workshop公開Mod(ビルド手順はリンク先を参照)
+
+| {counter:index}
+| Auto Sort Menus
+| link:sort_menus/[sort_menus]
+| Steam Workshop公開Mod
+
+| {counter:index}
+| JP Extra Localize
+| link:custom_localization/README.adoc[custom_localization]
+| Steamガイド「link:https://steamcommunity.com/sharedfiles/filedetails/?id=3842885544[実機プレイで翻訳をテスト・確認する方法]」のサンプルMod
 |===
-
 
 == ライセンス
 
-* 本リポジトリのModソースコード(*.gd, *.tres 等): MIT License (詳細は link:LICENSE[LICENSE] を参照)
-* `japanese_font_mgenplus` 同梱フォント: SIL Open Font License 1.1
+* 本リポジトリのModソースコード(*.gd, *.tres, *.csv 等): MIT License(詳細はlink:LICENSE[LICENSE]を参照)
+* ``japanese_font_mgenplus``同梱フォント: SIL Open Font License 1.1
 
+[NOTE]
+====
+本リポジトリの自作ファイルはMIT Licenseで公開していますが、Toziuha Night: Order of the Alchemists用のModとして利用・改変・配布する場合は、公式の「link:https://dannygaray60.itch.io/toziuha-night-order-of-the-alchemists/devlog/881362/toziuha-night-modding-rules-license[Toziuha Night Modding Rules - License]」にも従う必要があります。
+
+* Mod自体の収益化・販売の禁止
+* サブMod制作時の元の制作者への事前連絡
+====
 
 === サードパーティのフォントについて
 
-`japanese_font_mgenplus` では表示フォントに「Mgen+ (ムゲンプラス)」(http://jikasei.me/font/mgenplus/) を使用しています。
+``japanese_font_mgenplus``では表示フォントに「Mgen+ (ムゲンプラス)」(http://jikasei.me/font/mgenplus/)を使用しています。
 
 * Licensed under SIL Open Font License 1.1 (http://scripts.sil.org/OFL)
 * © 2015 自家製フォント工房

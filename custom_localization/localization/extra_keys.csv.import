@@ -1,0 +1,16 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+
+[deps]
+
+files=[ "res://mods/custom_localization/localization/extra_keys.ja.translation" ]
+
+source_file="res://mods/custom_localization/localization/extra_keys.csv"
+dest_files=[ "res://mods/custom_localization/localization/extra_keys.ja.translation" ]
+
+[params]
+
+compress=true
+delimiter=0

@@ -1,0 +1,29 @@
+= JP Extra Localize(custom_localization)
+
+== これはなに？
+
+Steamガイド「link:https://steamcommunity.com/sharedfiles/filedetails/?id=3842885544[実機プレイで翻訳をテスト・確認する方法]」のサンプルModです。 +
+ゲーム本体の翻訳データとは別に、Mod側から日本語(.ja.translation)の翻訳キーを追加・上書きするための最小構成サンプルとして配置しています。
+
+== 主な処理内容
+
+mod_main.gdでは起動時(_init)に以下の2つの処理を行っています。
+
+. **Mod側の追加翻訳ファイルの登録** +
+  res://mods/custom_localization/localization/ 配下にある .ja.translation ファイル(本サンプルでは extra_keys.ja.translation)を読み込み、TranslationServer に追加登録します。
+. **本体側の翻訳ファイルの再登録** +
+  res://localization/ 配下の .ja.translation ファイルを再読み込みして TranslationServer へ登録し直します。本体側のCSVを書き換えて実機テストを行う場合にも対応できる構成にしています。
+
+== ファイル構成
+
+* `mod_main.gd` : 翻訳ファイルの読み込み・登録処理
+* `metadata.tres` : Modのメタデータ定義
+* `localization/extra_keys.csv` : 追加翻訳キーのサンプルCSV(およびGodotインポート生成物)
+* `custom_localization.pck` : エクスポート済みのサンプルModファイル
+
+== 使い方
+
+* **そのまま試す場合** +
+  custom_localization.pck をゲームのModフォルダ(`C:\Users\(ユーザー名)\Documents\Toziuha Night OotA Mods`)に配置してゲームを起動してください。
+* **自分で編集してビルドする場合** +
+  Steamガイドの手順を参考に、localization/ 配下のCSVを編集(または対象言語の TRANSLATION_SUFFIX を変更)し、Godotの「プロジェクト > ツール > Export Mod」から metadata.tres を指定して .pck を出力してください。
