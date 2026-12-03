@@ -1,9 +1,6 @@
----
-Note on Third-Party Assets:
-The font files in `japanese_font_mgenplus/fonts/` are licensed under the SIL Open Font License, Version 1.1. See `japanese_font_mgenplus/fonts/SIL_Open_Font_License_1.1.txt` and `japanese_font_mgenplus/fonts/README_MgenPlus.txt` for details.
 MIT License
 
-Copyright (c) 2023 FatalErrorJP
+Copyright (c) 2026 FatalErrorJP
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
