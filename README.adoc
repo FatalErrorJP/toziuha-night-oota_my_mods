@@ -1,0 +1,39 @@
+= toziuha-night-oota_my_mods
+:toc: left
+:toc-title: 目次
+:icons: font
+:xrefstyle: basic
+:sectnums:
+:source-highlighter: highlightjs
+
+== これはなに？
+自作のToziuha Night: Order of the AlchemistsのModのソースコード置き場です。 +
+各Modの最新版はSteam Workshopにて公開しているので、そこからサブスクライブしてください。 +
+https://steamcommunity.com/profiles/76561199152309881/myworkshopfiles/?appid=2112750
+
+[cols="1,12,7" grid=all options="autowidth"]
+.対象のMod一覧
+|===
+| No              | Mod名                       | フォルダ
+
+| {counter:index} | Replaces JP font with Mgen+ | japanese_font_mgenplus
+| {counter:index} | Auto Sort Menus             | sort_menus
+|===
+
+
+== ライセンス
+
+* 本リポジトリのModソースコード(*.gd, *.tres 等): MIT License (詳細は link:LICENSE[LICENSE] を参照)
+* `japanese_font_mgenplus` 同梱フォント: SIL Open Font License 1.1
+
+
+=== サードパーティのフォントについて
+
+`japanese_font_mgenplus` では表示フォントに「Mgen+ (ムゲンプラス)」(http://jikasei.me/font/mgenplus/) を使用しています。
+
+* Licensed under SIL Open Font License 1.1 (http://scripts.sil.org/OFL)
+* © 2015 自家製フォント工房
+* © 2014, 2015 Adobe Systems Incorporated
+* © 2015 M+ FONTS PROJECT
+
+ライセンス全文および詳細は link:japanese_font_mgenplus/fonts/SIL_Open_Font_License_1.1.txt[SIL_Open_Font_License_1.1.txt] および link:japanese_font_mgenplus/fonts/README_MgenPlus.txt[README_MgenPlus.txt] を参照してください。

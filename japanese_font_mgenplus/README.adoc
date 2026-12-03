@@ -1,0 +1,24 @@
+= Replaces JP font with Mgen+
+
+== ビルド手順について
+
+ゲーム本体側のリソースファイル(res://assets/tres/fonts/*.tres)は本リポジトリには含めていません。 +
+このModをエクスポートする場合は、以下のSteamガイドの「8. フォントを差し替える」の手順6を参考に、各自の環境で.tresファイルを編集してください。
+
+* https://steamcommunity.com/sharedfiles/filedetails/?id=3842885544[Steam ガイド: 8. フォントを差し替える]
+
+== .tresファイルの設定パラメータ
+
+各ファイルの `Font > Font Data` には `res://mods/japanese_font_mgenplus/fonts/mgenplus-1p-medium.ttf` を指定し、以下のパラメータを設定してください。
+
+[cols="3,1,1,1" grid=all options="autowidth"]
+|===
+| 対象ファイル (res://assets/tres/fonts/) | Size | Extra Spacing: Top | Extra Spacing: Bottom
+
+| alkhemikal_small.tres                   | 10   | 0                  | 0
+| lana_pixel.tres                         | 8    | 1                  | 1
+| lana_pixel_dialog_name.tres             | 10   | 0                  | 0
+| lana_pixel_dialog_text.tres             | 8    | 2                  | -5
+| lana_pixel_x2.tres                      | 16   | 2                  | 0
+| venice_replace.tres                     | 11   | 0                  | 0
+|===

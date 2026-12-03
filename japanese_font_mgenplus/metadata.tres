@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=2]
+
+[ext_resource path="res://mods/japanese_font_mgenplus/mod_main.gd" type="Script" id=1]
+
+[resource]
+script = ExtResource( 1 )
+id = "japanese_font_mgenplus"
+author = "fatal_errojrp"
+description = "Replaces JP font with Mgen+."
+version_string = "1.1"
+modified_files = [  ]
+modified_dirs = [ "res://assets/tres/fonts" ]
+translations = [  ]
