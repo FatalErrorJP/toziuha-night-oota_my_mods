@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=2]
+
+[ext_resource path="res://mods/findings_read_status/mod_main.gd" type="Script" id=1]
+
+[resource]
+script = ExtResource( 1 )
+id = "findings_read_status"
+author = "fatal_errorjp"
+description = "Findings Read Status"
+version_string = "1.0"
+modified_files = [  ]
+modified_dirs = [  ]
+translations = [  ]

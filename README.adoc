@@ -31,6 +31,11 @@ Steam Workshop公開Modの最新版は、以下のページからサブスクラ
 | JP Extra Localize
 | link:custom_localization/README.adoc[custom_localization]
 | Steamガイド「link:https://steamcommunity.com/sharedfiles/filedetails/?id=3842885544[実機プレイで翻訳をテスト・確認する方法]」のサンプルMod
+
+| {counter:index}
+| Findings Read Status
+| link:findings_read_status/[findings_read_status]
+| Steam Workshop公開Mod
 |===
 
 == ライセンス
@@ -48,7 +53,7 @@ Steam Workshop公開Modの最新版は、以下のページからサブスクラ
 
 === サードパーティのフォントについて
 
-``japanese_font_mgenplus``では表示フォントに「Mgen+ (ムゲンプラス)」(http://jikasei.me/font/mgenplus/)を使用しています。
+``japanese_font_mgenplus``では表示フォントに「Mgen+ (ムゲンプラス)」(http://jikasei.me/font/mgenplus)を使用しています。
 
 * Licensed under SIL Open Font License 1.1 (http://scripts.sil.org/OFL)
 * © 2015 自家製フォント工房
