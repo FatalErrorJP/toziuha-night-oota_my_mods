@@ -36,6 +36,11 @@ Steam Workshop公開Modの最新版は、以下のページからサブスクラ
 | Findings Read Status
 | link:findings_read_status/[findings_read_status]
 | Steam Workshop公開Mod
+
+| {counter:index}
+| Early Save Travel
+| link:early_save_travel/[early_save_travel]
+| Steam Workshop公開Mod
 |===
 
 == ライセンス
@@ -53,7 +58,7 @@ Steam Workshop公開Modの最新版は、以下のページからサブスクラ
 
 === サードパーティのフォントについて
 
-``japanese_font_mgenplus``では表示フォントに「Mgen+ (ムゲンプラス)」(http://jikasei.me/font/mgenplus)を使用しています。
+``japanese_font_mgenplus``では表示フォントに「link:http://jikasei.me/font/mgenplus/[Mgen+ (ムゲンプラス)]」を使用しています。
 
 * Licensed under SIL Open Font License 1.1 (http://scripts.sil.org/OFL)
 * © 2015 自家製フォント工房

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=2]
+
+[ext_resource path="res://mods/early_save_travel/mod_main.gd" type="Script" id=1]
+
+[resource]
+script = ExtResource( 1 )
+id = "early_save_travel"
+author = "fatal_errorjp"
+description = "Early Save Travel"
+version_string = "1.0"
+modified_files = [  ]
+modified_dirs = [  ]
+translations = [  ]
