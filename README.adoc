@@ -41,6 +41,11 @@ Steam Workshop公開Modの最新版は、以下のページからサブスクラ
 | Early Save Travel
 | link:early_save_travel/[early_save_travel]
 | Steam Workshop公開Mod
+
+| {counter:index}
+| Radial Skill Menu
+| link:radial_skill_menu/[radial_skill_menu]
+| Steam Workshop公開Mod
 |===
 
 == ライセンス
