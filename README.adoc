@@ -46,6 +46,11 @@ Steam Workshop公開Modの最新版は、以下のページからサブスクラ
 | Radial Skill Menu
 | link:radial_skill_menu/[radial_skill_menu]
 | Steam Workshop公開Mod
+
+| {counter:index}
+| Elemental Icons for Alloy & Action Lists
+| link:elemental_list_icons/[elemental_list_icons]
+| Steam Workshop公開Mod
 |===
 
 == ライセンス
