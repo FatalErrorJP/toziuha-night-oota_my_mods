@@ -9,7 +9,7 @@ const LIST_ITEM_SELECTED_COLOR := Color.khaki
 
 var _edit_target: int = EditTarget.ALLOY # 現在編集中の対象種別(元素結合/アクションスキル)
 var _list_index: int = 0 # 中央リストで現在選択中の項目インデックス
-var _list_labels: Array = [] # 中央リストに生成した項目Labelノードの参照配列
+var _list_rows: Array = [] # 中央リストに生成した行コンテナ(HBoxContainer)の参照配列
 var _owned_alloys: Array = [] # 所持済みの元素結合データ一覧(先頭に「なし」を含む)
 var _owned_skills: Array = [] # 所持済みのアクションスキルデータ一覧(先頭に「なし」を含む)
 
@@ -17,15 +17,18 @@ onready var _pointers_root: Node2D = $RootControl/Pointers
 onready var _slots_container: Node2D = $RootControl/EditorSlotsContainer
 onready var _target_alloy_circuit: Node2D = $RootControl/TargetAlloyBox/AlloyCircuit
 onready var _target_alloy_icon: Sprite = $RootControl/TargetAlloyBox/AlloyIcon
+onready var _target_alloy_attr_icon: Sprite = $RootControl/TargetAlloyBox/AlloyAttrIcon
 onready var _target_skill_circuit: Node2D = $RootControl/TargetSkillBox/SkillCircuit
+onready var _target_skill_attr_icon: Sprite = $RootControl/TargetSkillBox/SkillAttrIcon
 onready var _target_mode_label: Label = $RootControl/TargetModeLabel
 onready var _list_title_label: Label = $RootControl/ListPanel/ListTitleLabel
 onready var _scroll_container: ScrollContainer = $RootControl/ListPanel/ScrollContainer
 onready var _list_container: VBoxContainer = $RootControl/ListPanel/ScrollContainer/ListContainer
-onready var _template_item_label: Label = $RootControl/ListPanel/ScrollContainer/ListContainer/TemplateItemLabel
+onready var _template_item_row: HBoxContainer = $RootControl/ListPanel/ScrollContainer/ListContainer/TemplateItemRow
 onready var _preview_alloy_circuit: Node2D = $RootControl/PreviewPanel/PreviewVisual/AlloyCircuit
 onready var _preview_alloy_icon: Sprite = $RootControl/PreviewPanel/PreviewVisual/AlloyIcon
 onready var _preview_skill_circuit: Node2D = $RootControl/PreviewPanel/PreviewVisual/SkillCircuit
+onready var _preview_attr_icon: Sprite = $RootControl/PreviewPanel/PreviewVisual/AttrIcon
 onready var _name_label: Label = $RootControl/PreviewPanel/NameLabel
 onready var _desc_label: Label = $RootControl/PreviewPanel/DescLabel
 
@@ -165,18 +168,21 @@ func _sync_list_index() -> void:
 func _rebuild_list_items() -> void:
 	# 古いリストをクリアする
 	for child in _list_container.get_children():
-		if child != _template_item_label:
+		if child != _template_item_row:
 			child.queue_free()
-	_list_labels.clear()
+	_list_rows.clear()
 
 	# 新しいリストを作成する
 	var items := _get_current_items()
 	for i in range(items.size()):
-		var lbl := _template_item_label.duplicate() as Label
-		lbl.visible = true
-		lbl.text = items[i]["name"]
-		_list_container.add_child(lbl)
-		_list_labels.append(lbl)
+		var row := _template_item_row.duplicate() as HBoxContainer
+		row.visible = true
+		var name_label := row.get_node("NameLabel") as Label
+		name_label.text = items[i]["name"]
+		var attr_icon := row.get_node("AttrIconSlot/AttrIcon") as Sprite
+		_apply_attr_icon(attr_icon, items[i]["attr_id"])
+		_list_container.add_child(row)
+		_list_rows.append(row)
 
 ## 編集中の元素結合/アクションスキルの一覧を取得する
 func _get_current_items() -> Array:
@@ -191,18 +197,28 @@ func _refresh_ui() -> void:
 	var target_key: String = EditTarget.keys()[_edit_target]
 	_target_mode_label.text = tr(target_key)
 	_list_title_label.text = tr(target_key)
-	_apply_alloy_visual(_target_alloy_circuit, _target_alloy_icon, GVar.ALLOYS.get(selected_slot["alloy_enum"], -1))
-	_apply_skill_visual(_target_skill_circuit, GVar.EC_ACTION.get(selected_slot["skill_enum"], -1))
+	_apply_alloy_visual(
+		_target_alloy_circuit,
+		_target_alloy_icon,
+		_target_alloy_attr_icon,
+		GVar.ALLOYS.get(selected_slot["alloy_enum"], -1)
+	)
+	_apply_skill_visual(
+		_target_skill_circuit,
+		_target_skill_attr_icon,
+		GVar.EC_ACTION.get(selected_slot["skill_enum"], -1)
+	)
 	for i in range(MAX_SLOTS):
 		_pointers_root.get_node("Pointer%d" % i).visible = (i == _selected_slot_number)
 
 	# 画面中央のリスト項目の選択状態を更新し、再描画する
 	var items := _get_current_items()
-	for i in range(_list_labels.size()):
+	for i in range(_list_rows.size()):
+		var name_label := _list_rows[i].get_node("NameLabel") as Label
 		if i == _list_index:
-			_list_labels[i].modulate = LIST_ITEM_SELECTED_COLOR
+			name_label.modulate = LIST_ITEM_SELECTED_COLOR
 		else:
-			_list_labels[i].modulate = LIST_ITEM_NORMAL_COLOR
+			name_label.modulate = LIST_ITEM_NORMAL_COLOR
 	_scroll_to_selected_item()
 
 	# 画面右側の元素結合/アクションスキルの項目を再描画する
@@ -213,19 +229,19 @@ func _refresh_ui() -> void:
 		_preview_alloy_circuit.visible = true
 		_preview_alloy_icon.visible = true
 		_preview_skill_circuit.visible = false
-		_apply_alloy_visual(_preview_alloy_circuit, _preview_alloy_icon, item["id"])
+		_apply_alloy_visual(_preview_alloy_circuit, _preview_alloy_icon, _preview_attr_icon, item["id"])
 	else:
 		_preview_alloy_circuit.visible = false
 		_preview_alloy_icon.visible = false
 		_preview_skill_circuit.visible = true
-		_apply_skill_visual(_preview_skill_circuit, item["id"])
+		_apply_skill_visual(_preview_skill_circuit, _preview_attr_icon, item["id"])
 
 ## 画面中央のリスト項目の描画を修正し、現在選択中の項目が見える位置までスクロールする
 func _scroll_to_selected_item() -> void:
 	yield(get_tree(), "idle_frame")
-	var lbl = _list_labels[_list_index]
-	if is_instance_valid(lbl):
-		_scroll_container.ensure_control_visible(lbl)
+	var row = _list_rows[_list_index]
+	if is_instance_valid(row):
+		_scroll_container.ensure_control_visible(row)
 
 #####################################################################
 # ラジアルメニューの編集画面の操作に関わる処理

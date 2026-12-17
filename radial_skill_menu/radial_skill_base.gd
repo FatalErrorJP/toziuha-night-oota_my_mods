@@ -111,7 +111,7 @@ func _load_slots() -> Array:
 
 	return slots
 
-## enum名から元素結合の表示用データ(id/enum_name/name/desc)を取得する
+## enum名から元素結合の表示用データ(id/enum_name/name/desc/attr_id)を取得する
 func _get_alloy_item(enum_name: String) -> Dictionary:
 	var item_id: int = GVar.ALLOYS.get(enum_name, GVar.ALLOYS.NONE)
 	if enum_name == "NONE" or item_id < 0:
@@ -119,16 +119,18 @@ func _get_alloy_item(enum_name: String) -> Dictionary:
 			"id": GVar.ALLOYS.NONE,
 			"enum_name": "NONE",
 			"name": tr("NONE"),
-			"desc": tr("ABOUT_ALLOY")
+			"desc": tr("ABOUT_ALLOY"),
+			"attr_id": -1
 		}
 	return {
 		"id": item_id,
 		"enum_name": enum_name,
 		"name": tr(enum_name + "_TITLE"),
-		"desc": tr(enum_name + "_DESC")
+		"desc": tr(enum_name + "_DESC"),
+		"attr_id": _get_alloy_attr_id(item_id)
 	}
 
-## enum名からアクションスキルの表示用データ(id/enum_name/name/desc)を取得する
+## enum名からアクションスキルの表示用データ(id/enum_name/name/desc/attr_id)を取得する
 func _get_skill_item(enum_name: String) -> Dictionary:
 	var item_id: int = GVar.EC_ACTION.get(enum_name, GVar.EC_ACTION.NONE)
 	if enum_name == "NONE" or item_id < 0:
@@ -136,14 +138,36 @@ func _get_skill_item(enum_name: String) -> Dictionary:
 			"id": GVar.EC_ACTION.NONE,
 			"enum_name": "NONE",
 			"name": tr("NONE"),
-			"desc": tr("ABOUT_ACTION")
+			"desc": tr("ABOUT_ACTION"),
+			"attr_id": -1
 		}
 	return {
 		"id": item_id,
 		"enum_name": enum_name,
 		"name": ElementalCircuits.get_circuit_string(GVar.EC_MODE.ACTION, item_id, true),
-		"desc": tr(enum_name + "_DESC")
+		"desc": tr(enum_name + "_DESC"),
+		"attr_id": _get_skill_attr_id(item_id)
 	}
+
+## 元素結合IDから属性アイコンのフレーム番号(GVar.ATTRB_ELEMENTAL、無属性は-1)を取得する
+func _get_alloy_attr_id(alloy_id: int) -> int:
+	if alloy_id < 0:
+		return -1
+	return _parse_first_attr_id(Alloys.get_attrbs_elemental(alloy_id + 1))
+
+## アクションスキルIDから属性アイコンのフレーム番号(GVar.ATTRB_ELEMENTAL、無属性は-1)を取得する
+func _get_skill_attr_id(skill_id: int) -> int:
+	if skill_id < 0:
+		return -1
+	return _parse_first_attr_id(ElementalCircuits.get_attrbs_elemental(skill_id))
+
+## 属性名配列から最初に一致したGVar.ATTRB_ELEMENTALの値を返す(該当なしは-1)
+func _parse_first_attr_id(attrs: Array) -> int:
+	for attr_name in attrs:
+		var attr_id: int = GVar.ATTRB_ELEMENTAL.get(attr_name, -1)
+		if attr_id >= 0:
+			return attr_id
+	return -1
 
 #####################################################################
 # スロット表示更新に関わる共通処理
@@ -156,15 +180,17 @@ func _refresh_all_slots(slots_container: Node2D) -> void:
 		_apply_alloy_visual(
 			slot_node.get_node("AlloyCircuit") as Node2D,
 			slot_node.get_node("AlloyIcon") as Sprite,
+			slot_node.get_node("AlloyAttrIcon") as Sprite,
 			GVar.ALLOYS.get(data["alloy_enum"], -1)
 		)
 		_apply_skill_visual(
 			slot_node.get_node("SkillCircuit") as Node2D,
+			slot_node.get_node("SkillAttrIcon") as Sprite,
 			GVar.EC_ACTION.get(data["skill_enum"], -1)
 		)
 
 ## 元素結合の見た目を設定値に応じて調整する
-func _apply_alloy_visual(circuit: Node2D, icon: Sprite, alloy_id: int) -> void:
+func _apply_alloy_visual(circuit: Node2D, icon: Sprite, attr_icon: Sprite, alloy_id: int) -> void:
 	circuit.action = -1
 	circuit.ability = -1
 	circuit.subweapon = -1
@@ -172,11 +198,21 @@ func _apply_alloy_visual(circuit: Node2D, icon: Sprite, alloy_id: int) -> void:
 	icon.visible = (alloy_id >= 0)
 	if alloy_id >= 0:
 		icon.frame = alloy_id
+	_apply_attr_icon(attr_icon, _get_alloy_attr_id(alloy_id))
 
 ## アクションスキルの見た目を設定値に応じて調整する
-func _apply_skill_visual(circuit: Node2D, skill_id: int) -> void:
+func _apply_skill_visual(circuit: Node2D, attr_icon: Sprite, skill_id: int) -> void:
 	circuit.circuit_mode = GVar.EC_MODE.ACTION
 	circuit.action = skill_id
+	_apply_attr_icon(attr_icon, _get_skill_attr_id(skill_id))
+
+## 属性アイコンの表示状態とフレーム番号を更新する
+func _apply_attr_icon(attr_icon: Sprite, attr_id: int) -> void:
+	if attr_icon == null:
+		return
+	attr_icon.visible = (attr_id >= 0)
+	if attr_id >= 0:
+		attr_icon.frame = attr_id
 
 #####################################################################
 # 右スティック入力に関わる共通処理
@@ -201,3 +237,4 @@ func _vector_to_slot_number(vec: Vector2) -> int:
 	if local_deg >= 90.0 - CARDINAL_HALF_ANGLE_DEG:
 		return wrapi(quadrant * 2 + 2, 0, MAX_SLOTS)
 	return quadrant * 2 + 1
+	

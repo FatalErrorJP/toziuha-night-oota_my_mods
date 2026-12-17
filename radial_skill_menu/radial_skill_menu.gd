@@ -10,9 +10,11 @@ onready var _pointer_line: Line2D = $WheelCanvas/PointerLine
 onready var _slots_container: Node2D = $WheelCanvas/SlotsContainer
 onready var _left_alloy_circuit: Node2D = $WheelCanvas/LeftPanel/AlloyVisual/AlloyCircuit
 onready var _left_alloy_icon: Sprite = $WheelCanvas/LeftPanel/AlloyVisual/AlloyIcon
+onready var _left_alloy_attr_icon: Sprite = $WheelCanvas/LeftPanel/AlloyVisual/AlloyAttrIcon
 onready var _left_title: Label = $WheelCanvas/LeftPanel/TitleLabel
 onready var _left_desc: Label = $WheelCanvas/LeftPanel/DescLabel
 onready var _right_skill_circuit: Node2D = $WheelCanvas/RightPanel/SkillVisual/SkillCircuit
+onready var _right_skill_attr_icon: Sprite = $WheelCanvas/RightPanel/SkillVisual/SkillAttrIcon
 onready var _right_title: Label = $WheelCanvas/RightPanel/TitleLabel
 onready var _right_desc: Label = $WheelCanvas/RightPanel/DescLabel
 
@@ -101,11 +103,11 @@ func _refresh_ui() -> void:
 
 	_left_title.text = alloy_item["name"]
 	_left_desc.text = alloy_item["desc"]
-	_apply_alloy_visual(_left_alloy_circuit, _left_alloy_icon, alloy_item["id"])
+	_apply_alloy_visual(_left_alloy_circuit, _left_alloy_icon, _left_alloy_attr_icon, alloy_item["id"])
 
 	_right_title.text = skill_item["name"]
 	_right_desc.text = skill_item["desc"]
-	_apply_skill_visual(_right_skill_circuit, skill_item["id"])
+	_apply_skill_visual(_right_skill_circuit, _right_skill_attr_icon, skill_item["id"])
 
 ## 中央から選択中スロットへ向かうポインター線を更新する
 func _update_pointer_line() -> void:
@@ -139,3 +141,4 @@ func _handle_right_stick_menu() -> void:
 
 	_selected_slot_number = next_slot_number
 	_refresh_ui()
+

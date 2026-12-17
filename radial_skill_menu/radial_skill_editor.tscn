@@ -1,9 +1,10 @@
-[gd_scene load_steps=9 format=2]
+[gd_scene load_steps=10 format=2]
 
 [ext_resource path="res://mods/radial_skill_menu/radial_skill_editor.gd" type="Script" id=1]
 [ext_resource path="res://assets/tres/fonts/lana_pixel_dialog_text.tres" type="DynamicFont" id=3]
 [ext_resource path="res://src/game_objects/elemental_circuit.tscn" type="PackedScene" id=4]
 [ext_resource path="res://assets/sprites/alloys_elements.png" type="Texture" id=5]
+[ext_resource path="res://assets/sprites/attributes/elemental_color.png" type="Texture" id=6]
 
 [sub_resource type="StyleBoxFlat" id=1]
 bg_color = Color( 0.05, 0.06, 0.09, 0.36 )
@@ -87,6 +88,14 @@ texture = ExtResource( 5 )
 hframes = 10
 vframes = 5
 
+[node name="AlloyAttrIcon" type="Sprite" parent="RootControl/TargetAlloyBox"]
+light_mask = 0
+position = Vector2( 10, 10 )
+scale = Vector2( 0.5, 0.5 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
+
 [node name="TargetSkillBox" type="Node2D" parent="RootControl"]
 position = Vector2( 88, 26 )
 
@@ -94,6 +103,14 @@ position = Vector2( 88, 26 )
 scale = Vector2( 0.66, 0.66 )
 action = 0
 is_for_ui = true
+
+[node name="SkillAttrIcon" type="Sprite" parent="RootControl/TargetSkillBox"]
+light_mask = 0
+position = Vector2( 10, 10 )
+scale = Vector2( 0.5, 0.5 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
 
 [node name="TargetModeLabel" type="Label" parent="RootControl"]
 margin_left = 7.0
@@ -188,11 +205,27 @@ texture = ExtResource( 5 )
 hframes = 10
 vframes = 5
 
+[node name="AlloyAttrIcon" type="Sprite" parent="RootControl/EditorSlotsContainer/Slot0"]
+light_mask = 0
+position = Vector2( -1.4, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
+
 [node name="SkillCircuit" parent="RootControl/EditorSlotsContainer/Slot0" instance=ExtResource( 4 )]
 position = Vector2( 5.4, 0 )
 scale = Vector2( 0.24, 0.24 )
 action = 0
 is_for_ui = true
+
+[node name="SkillAttrIcon" type="Sprite" parent="RootControl/EditorSlotsContainer/Slot0"]
+light_mask = 0
+position = Vector2( 9.4, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
 
 [node name="Slot1" type="Node2D" parent="RootControl/EditorSlotsContainer"]
 position = Vector2( 30, 25 )
@@ -212,11 +245,27 @@ texture = ExtResource( 5 )
 hframes = 10
 vframes = 5
 
+[node name="AlloyAttrIcon" type="Sprite" parent="RootControl/EditorSlotsContainer/Slot1"]
+light_mask = 0
+position = Vector2( -1.4, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
+
 [node name="SkillCircuit" parent="RootControl/EditorSlotsContainer/Slot1" instance=ExtResource( 4 )]
 position = Vector2( 5.4, 0 )
 scale = Vector2( 0.24, 0.24 )
 action = 0
 is_for_ui = true
+
+[node name="SkillAttrIcon" type="Sprite" parent="RootControl/EditorSlotsContainer/Slot1"]
+light_mask = 0
+position = Vector2( 9.4, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
 
 [node name="Slot2" type="Node2D" parent="RootControl/EditorSlotsContainer"]
 position = Vector2( 0, 48 )
@@ -236,11 +285,27 @@ texture = ExtResource( 5 )
 hframes = 10
 vframes = 5
 
+[node name="AlloyAttrIcon" type="Sprite" parent="RootControl/EditorSlotsContainer/Slot2"]
+light_mask = 0
+position = Vector2( -1.4, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
+
 [node name="SkillCircuit" parent="RootControl/EditorSlotsContainer/Slot2" instance=ExtResource( 4 )]
 position = Vector2( 5.4, 0 )
 scale = Vector2( 0.24, 0.24 )
 action = 0
 is_for_ui = true
+
+[node name="SkillAttrIcon" type="Sprite" parent="RootControl/EditorSlotsContainer/Slot2"]
+light_mask = 0
+position = Vector2( 9.4, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
 
 [node name="Slot3" type="Node2D" parent="RootControl/EditorSlotsContainer"]
 position = Vector2( -30, 25 )
@@ -260,11 +325,27 @@ texture = ExtResource( 5 )
 hframes = 10
 vframes = 5
 
+[node name="AlloyAttrIcon" type="Sprite" parent="RootControl/EditorSlotsContainer/Slot3"]
+light_mask = 0
+position = Vector2( -1.4, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
+
 [node name="SkillCircuit" parent="RootControl/EditorSlotsContainer/Slot3" instance=ExtResource( 4 )]
 position = Vector2( 5.4, 0 )
 scale = Vector2( 0.24, 0.24 )
 action = 0
 is_for_ui = true
+
+[node name="SkillAttrIcon" type="Sprite" parent="RootControl/EditorSlotsContainer/Slot3"]
+light_mask = 0
+position = Vector2( 9.4, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
 
 [node name="Slot4" type="Node2D" parent="RootControl/EditorSlotsContainer"]
 position = Vector2( -40, 0 )
@@ -284,11 +365,27 @@ texture = ExtResource( 5 )
 hframes = 10
 vframes = 5
 
+[node name="AlloyAttrIcon" type="Sprite" parent="RootControl/EditorSlotsContainer/Slot4"]
+light_mask = 0
+position = Vector2( -1.4, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
+
 [node name="SkillCircuit" parent="RootControl/EditorSlotsContainer/Slot4" instance=ExtResource( 4 )]
 position = Vector2( 5.4, 0 )
 scale = Vector2( 0.24, 0.24 )
 action = 0
 is_for_ui = true
+
+[node name="SkillAttrIcon" type="Sprite" parent="RootControl/EditorSlotsContainer/Slot4"]
+light_mask = 0
+position = Vector2( 9.4, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
 
 [node name="Slot5" type="Node2D" parent="RootControl/EditorSlotsContainer"]
 position = Vector2( -30, -25 )
@@ -308,11 +405,27 @@ texture = ExtResource( 5 )
 hframes = 10
 vframes = 5
 
+[node name="AlloyAttrIcon" type="Sprite" parent="RootControl/EditorSlotsContainer/Slot5"]
+light_mask = 0
+position = Vector2( -1.4, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
+
 [node name="SkillCircuit" parent="RootControl/EditorSlotsContainer/Slot5" instance=ExtResource( 4 )]
 position = Vector2( 5.4, 0 )
 scale = Vector2( 0.24, 0.24 )
 action = 0
 is_for_ui = true
+
+[node name="SkillAttrIcon" type="Sprite" parent="RootControl/EditorSlotsContainer/Slot5"]
+light_mask = 0
+position = Vector2( 9.4, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
 
 [node name="Slot6" type="Node2D" parent="RootControl/EditorSlotsContainer"]
 position = Vector2( 0, -48 )
@@ -332,11 +445,27 @@ texture = ExtResource( 5 )
 hframes = 10
 vframes = 5
 
+[node name="AlloyAttrIcon" type="Sprite" parent="RootControl/EditorSlotsContainer/Slot6"]
+light_mask = 0
+position = Vector2( -1.4, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
+
 [node name="SkillCircuit" parent="RootControl/EditorSlotsContainer/Slot6" instance=ExtResource( 4 )]
 position = Vector2( 5.4, 0 )
 scale = Vector2( 0.24, 0.24 )
 action = 0
 is_for_ui = true
+
+[node name="SkillAttrIcon" type="Sprite" parent="RootControl/EditorSlotsContainer/Slot6"]
+light_mask = 0
+position = Vector2( 9.4, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
 
 [node name="Slot7" type="Node2D" parent="RootControl/EditorSlotsContainer"]
 position = Vector2( 30, -25 )
@@ -356,11 +485,27 @@ texture = ExtResource( 5 )
 hframes = 10
 vframes = 5
 
+[node name="AlloyAttrIcon" type="Sprite" parent="RootControl/EditorSlotsContainer/Slot7"]
+light_mask = 0
+position = Vector2( -1.4, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
+
 [node name="SkillCircuit" parent="RootControl/EditorSlotsContainer/Slot7" instance=ExtResource( 4 )]
 position = Vector2( 5.4, 0 )
 scale = Vector2( 0.24, 0.24 )
 action = 0
 is_for_ui = true
+
+[node name="SkillAttrIcon" type="Sprite" parent="RootControl/EditorSlotsContainer/Slot7"]
+light_mask = 0
+position = Vector2( 9.4, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
 
 [node name="ListPanel" type="Panel" parent="RootControl"]
 anchor_left = 0.5
@@ -398,13 +543,38 @@ margin_right = 101.0
 mouse_filter = 2
 size_flags_horizontal = 3
 
-[node name="TemplateItemLabel" type="Label" parent="RootControl/ListPanel/ScrollContainer/ListContainer"]
+[node name="TemplateItemRow" type="HBoxContainer" parent="RootControl/ListPanel/ScrollContainer/ListContainer"]
 visible = false
-margin_right = 35.0
-margin_bottom = 10.0
-rect_min_size = Vector2( 0, 10 )
+margin_right = 101.0
+margin_bottom = 16.0
+mouse_filter = 2
+size_flags_horizontal = 3
+custom_constants/separation = 2
+
+[node name="NameLabel" type="Label" parent="RootControl/ListPanel/ScrollContainer/ListContainer/TemplateItemRow"]
+margin_top = 3.0
+margin_right = 83.0
+margin_bottom = 15.0
+rect_min_size = Vector2( 0, 12 )
+size_flags_horizontal = 3
 custom_fonts/font = ExtResource( 3 )
 text = "C_TITLE"
+clip_text = true
+
+[node name="AttrIconSlot" type="Control" parent="RootControl/ListPanel/ScrollContainer/ListContainer/TemplateItemRow"]
+margin_left = 85.0
+margin_right = 101.0
+margin_bottom = 16.0
+rect_min_size = Vector2( 12, 12 )
+mouse_filter = 2
+size_flags_vertical = 4
+
+[node name="AttrIcon" type="Sprite" parent="RootControl/ListPanel/ScrollContainer/ListContainer/TemplateItemRow/AttrIconSlot"]
+light_mask = 0
+position = Vector2( 8, 8 )
+scale = Vector2( 0.5, 0.5 )
+texture = ExtResource( 6 )
+hframes = 8
 
 [node name="PreviewPanel" type="Control" parent="RootControl"]
 anchor_left = 0.5
@@ -434,6 +604,14 @@ vframes = 5
 visible = false
 scale = Vector2( 0.62, 0.62 )
 is_for_ui = true
+
+[node name="AttrIcon" type="Sprite" parent="RootControl/PreviewPanel/PreviewVisual"]
+light_mask = 0
+position = Vector2( 10, 10 )
+scale = Vector2( 0.5, 0.5 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
 
 [node name="NameLabel" type="Label" parent="RootControl/PreviewPanel"]
 anchor_right = 1.0

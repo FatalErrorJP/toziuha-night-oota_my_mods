@@ -1,10 +1,10 @@
 [gd_scene load_steps=6 format=2]
 
 [ext_resource path="res://mods/radial_skill_menu/radial_skill_menu.gd" type="Script" id=1]
-[ext_resource path="res://assets/tres/fonts/lana_pixel_dialog_name.tres" type="DynamicFont" id=2]
 [ext_resource path="res://assets/tres/fonts/lana_pixel_dialog_text.tres" type="DynamicFont" id=3]
 [ext_resource path="res://src/game_objects/elemental_circuit.tscn" type="PackedScene" id=4]
 [ext_resource path="res://assets/sprites/alloys_elements.png" type="Texture" id=5]
+[ext_resource path="res://assets/sprites/attributes/elemental_color.png" type="Texture" id=6]
 
 [node name="RadialSkillMenu" type="Control"]
 pause_mode = 2
@@ -59,12 +59,27 @@ hframes = 10
 vframes = 5
 frame = 2
 
+[node name="AlloyAttrIcon" type="Sprite" parent="WheelCanvas/SlotsContainer/Slot0"]
+light_mask = 0
+position = Vector2( -2, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
+
 [node name="SkillCircuit" parent="WheelCanvas/SlotsContainer/Slot0" instance=ExtResource( 4 )]
 position = Vector2( 6, 0 )
 scale = Vector2( 0.25, 0.25 )
 action = 2
-custom_color = Color( 0, 0.298039, 1, 1 )
 is_for_ui = true
+
+[node name="SkillAttrIcon" type="Sprite" parent="WheelCanvas/SlotsContainer/Slot0"]
+light_mask = 0
+position = Vector2( 10, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
 
 [node name="Slot1" type="Node2D" parent="WheelCanvas/SlotsContainer"]
 position = Vector2( 31.112, 31.112 )
@@ -86,12 +101,27 @@ hframes = 10
 vframes = 5
 frame = 1
 
+[node name="AlloyAttrIcon" type="Sprite" parent="WheelCanvas/SlotsContainer/Slot1"]
+light_mask = 0
+position = Vector2( -2, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
+
 [node name="SkillCircuit" parent="WheelCanvas/SlotsContainer/Slot1" instance=ExtResource( 4 )]
 position = Vector2( 6, 0 )
 scale = Vector2( 0.25, 0.25 )
 action = 5
-custom_color = Color( 0, 0.298039, 1, 1 )
 is_for_ui = true
+
+[node name="SkillAttrIcon" type="Sprite" parent="WheelCanvas/SlotsContainer/Slot1"]
+light_mask = 0
+position = Vector2( 10, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
 
 [node name="Slot2" type="Node2D" parent="WheelCanvas/SlotsContainer"]
 position = Vector2( 0, 48 )
@@ -113,12 +143,27 @@ hframes = 10
 vframes = 5
 frame = 4
 
+[node name="AlloyAttrIcon" type="Sprite" parent="WheelCanvas/SlotsContainer/Slot2"]
+light_mask = 0
+position = Vector2( -2, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
+
 [node name="SkillCircuit" parent="WheelCanvas/SlotsContainer/Slot2" instance=ExtResource( 4 )]
 position = Vector2( 6, 0 )
 scale = Vector2( 0.25, 0.25 )
 action = 6
-custom_color = Color( 0, 0.298039, 1, 1 )
 is_for_ui = true
+
+[node name="SkillAttrIcon" type="Sprite" parent="WheelCanvas/SlotsContainer/Slot2"]
+light_mask = 0
+position = Vector2( 10, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
 
 [node name="Slot3" type="Node2D" parent="WheelCanvas/SlotsContainer"]
 position = Vector2( -31.112, 31.112 )
@@ -140,12 +185,27 @@ hframes = 10
 vframes = 5
 frame = 3
 
+[node name="AlloyAttrIcon" type="Sprite" parent="WheelCanvas/SlotsContainer/Slot3"]
+light_mask = 0
+position = Vector2( -2, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
+
 [node name="SkillCircuit" parent="WheelCanvas/SlotsContainer/Slot3" instance=ExtResource( 4 )]
 position = Vector2( 6, 0 )
 scale = Vector2( 0.25, 0.25 )
 action = 11
-custom_color = Color( 0, 0.298039, 1, 1 )
 is_for_ui = true
+
+[node name="SkillAttrIcon" type="Sprite" parent="WheelCanvas/SlotsContainer/Slot3"]
+light_mask = 0
+position = Vector2( 10, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
 
 [node name="Slot4" type="Node2D" parent="WheelCanvas/SlotsContainer"]
 position = Vector2( -44, 0 )
@@ -167,12 +227,27 @@ hframes = 10
 vframes = 5
 frame = 5
 
+[node name="AlloyAttrIcon" type="Sprite" parent="WheelCanvas/SlotsContainer/Slot4"]
+light_mask = 0
+position = Vector2( -2, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
+
 [node name="SkillCircuit" parent="WheelCanvas/SlotsContainer/Slot4" instance=ExtResource( 4 )]
 position = Vector2( 6, 0 )
 scale = Vector2( 0.25, 0.25 )
 action = 2
-custom_color = Color( 0, 0.298039, 1, 1 )
 is_for_ui = true
+
+[node name="SkillAttrIcon" type="Sprite" parent="WheelCanvas/SlotsContainer/Slot4"]
+light_mask = 0
+position = Vector2( 10, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
 
 [node name="Slot5" type="Node2D" parent="WheelCanvas/SlotsContainer"]
 position = Vector2( -31.112, -31.112 )
@@ -194,12 +269,27 @@ hframes = 10
 vframes = 5
 frame = 7
 
+[node name="AlloyAttrIcon" type="Sprite" parent="WheelCanvas/SlotsContainer/Slot5"]
+light_mask = 0
+position = Vector2( -2, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
+
 [node name="SkillCircuit" parent="WheelCanvas/SlotsContainer/Slot5" instance=ExtResource( 4 )]
 position = Vector2( 6, 0 )
 scale = Vector2( 0.25, 0.25 )
 action = 17
-custom_color = Color( 0, 0.298039, 1, 1 )
 is_for_ui = true
+
+[node name="SkillAttrIcon" type="Sprite" parent="WheelCanvas/SlotsContainer/Slot5"]
+light_mask = 0
+position = Vector2( 10, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
 
 [node name="Slot6" type="Node2D" parent="WheelCanvas/SlotsContainer"]
 position = Vector2( 0, -48 )
@@ -221,12 +311,27 @@ hframes = 10
 vframes = 5
 frame = 6
 
+[node name="AlloyAttrIcon" type="Sprite" parent="WheelCanvas/SlotsContainer/Slot6"]
+light_mask = 0
+position = Vector2( -2, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
+
 [node name="SkillCircuit" parent="WheelCanvas/SlotsContainer/Slot6" instance=ExtResource( 4 )]
 position = Vector2( 6, 0 )
 scale = Vector2( 0.25, 0.25 )
 action = 13
-custom_color = Color( 0, 0.298039, 1, 1 )
 is_for_ui = true
+
+[node name="SkillAttrIcon" type="Sprite" parent="WheelCanvas/SlotsContainer/Slot6"]
+light_mask = 0
+position = Vector2( 10, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
 
 [node name="Slot7" type="Node2D" parent="WheelCanvas/SlotsContainer"]
 position = Vector2( 31.112, -31.112 )
@@ -247,12 +352,27 @@ texture = ExtResource( 5 )
 hframes = 10
 vframes = 5
 
+[node name="AlloyAttrIcon" type="Sprite" parent="WheelCanvas/SlotsContainer/Slot7"]
+light_mask = 0
+position = Vector2( -2, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
+
 [node name="SkillCircuit" parent="WheelCanvas/SlotsContainer/Slot7" instance=ExtResource( 4 )]
 position = Vector2( 6, 0 )
 scale = Vector2( 0.25, 0.25 )
 action = 12
-custom_color = Color( 0, 0.298039, 1, 1 )
 is_for_ui = true
+
+[node name="SkillAttrIcon" type="Sprite" parent="WheelCanvas/SlotsContainer/Slot7"]
+light_mask = 0
+position = Vector2( 10, 4 )
+scale = Vector2( 0.25, 0.25 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
 
 [node name="LeftPanel" type="Control" parent="WheelCanvas"]
 anchor_left = 0.5
@@ -282,13 +402,21 @@ hframes = 10
 vframes = 5
 frame = 6
 
+[node name="AlloyAttrIcon" type="Sprite" parent="WheelCanvas/LeftPanel/AlloyVisual"]
+light_mask = 0
+position = Vector2( 12, 12 )
+scale = Vector2( 0.5, 0.5 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
+
 [node name="TitleLabel" type="Label" parent="WheelCanvas/LeftPanel"]
 anchor_right = 1.0
 margin_left = -4.0
 margin_top = 48.0
 margin_right = -4.0
 margin_bottom = 66.0
-custom_fonts/font = ExtResource( 2 )
+custom_fonts/font = ExtResource( 3 )
 text = "C_TITLE"
 align = 1
 
@@ -319,15 +447,22 @@ position = Vector2( 44, 26 )
 [node name="SkillCircuit" parent="WheelCanvas/RightPanel/SkillVisual" instance=ExtResource( 4 )]
 scale = Vector2( 0.85, 0.85 )
 action = 13
-custom_color = Color( 0, 0.298039, 1, 1 )
 is_for_ui = true
+
+[node name="SkillAttrIcon" type="Sprite" parent="WheelCanvas/RightPanel/SkillVisual"]
+light_mask = 0
+position = Vector2( 12, 12 )
+scale = Vector2( 0.5, 0.5 )
+z_index = 2
+texture = ExtResource( 6 )
+hframes = 8
 
 [node name="TitleLabel" type="Label" parent="WheelCanvas/RightPanel"]
 anchor_right = 1.0
 margin_left = 2.0
 margin_top = 48.0
 margin_bottom = 66.0
-custom_fonts/font = ExtResource( 2 )
+custom_fonts/font = ExtResource( 3 )
 text = "C_TITLE"
 align = 1
 
