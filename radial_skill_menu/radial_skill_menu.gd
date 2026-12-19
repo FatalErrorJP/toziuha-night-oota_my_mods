@@ -5,6 +5,7 @@ const SELECT_STICK_THRESHOLD := 0.55 # 開いている間に選択スロット�
 const RELEASE_STICK_THRESHOLD := 0.30 # メニューを閉じて確定する傾き
 const REOPEN_COOLDOWN_SEC := 0.15 # 閉じた直後に跳ね戻りで再オープンしないための待機秒数
 var _reopen_cooldown: float = 0.0 # 再オープン禁止の残り時間(秒)
+var _wait_stick_neutral: bool = false # 無効化後に誤爆オープンしないよう、ニュートラル復帰を待つか
 
 onready var _pointer_line: Line2D = $WheelCanvas/PointerLine
 onready var _slots_container: Node2D = $WheelCanvas/SlotsContainer
@@ -123,7 +124,19 @@ func _handle_right_stick_menu() -> void:
 	var r_vec := _read_right_stick()
 	var stick_length := r_vec.length()
 
+	if stick_length < RELEASE_STICK_THRESHOLD:
+		_wait_stick_neutral = false
+
+	if _is_disable_key_pressed():
+		if visible:
+			_close_menu(true)
+		if stick_length >= RELEASE_STICK_THRESHOLD:
+			_wait_stick_neutral = true
+		return
+
 	if not visible:
+		if _wait_stick_neutral:
+			return
 		if _reopen_cooldown <= 0.0 and stick_length >= OPEN_STICK_THRESHOLD:
 			_open_menu(_vector_to_slot_number(r_vec))
 		return
@@ -142,3 +155,6 @@ func _handle_right_stick_menu() -> void:
 	_selected_slot_number = next_slot_number
 	_refresh_ui()
 
+## ui_focus_next / ui_focus_prev が押されているか
+func _is_disable_key_pressed() -> bool:
+	return Input.is_action_pressed("ui_focus_next") or Input.is_action_pressed("ui_focus_prev")
