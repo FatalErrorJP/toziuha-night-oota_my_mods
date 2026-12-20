@@ -12,45 +12,18 @@ Steam Workshop公開Modの最新版は、以下のページからサブスクラ
 
 * https://steamcommunity.com/profiles/76561199152309881/myworkshopfiles/?appid=2112750[Steam Workshop(fatal_errorjp)]
 
-[cols="1,8,7,10" grid=all options="autowidth"]
+[cols="1,8,7" grid=all options="autowidth"]
 .対象のMod一覧
 |===
-| No | Mod名 | フォルダ | 備考
+| No              | Mod名                                    | フォルダ
 
-| {counter:index}
-| Replaces JP font with Mgen+
-| link:japanese_font_mgenplus/README.adoc[japanese_font_mgenplus]
-| Steam Workshop公開Mod(ビルド手順はリンク先を参照)
-
-| {counter:index}
-| Auto Sort Menus
-| link:sort_menus/[sort_menus]
-| Steam Workshop公開Mod
-
-| {counter:index}
-| JP Extra Localize
-| link:custom_localization/README.adoc[custom_localization]
-| Steamガイド「link:https://steamcommunity.com/sharedfiles/filedetails/?id=3842885544[実機プレイで翻訳をテスト・確認する方法]」のサンプルMod
-
-| {counter:index}
-| Findings Read Status
-| link:findings_read_status/[findings_read_status]
-| Steam Workshop公開Mod
-
-| {counter:index}
-| Early Save Travel
-| link:early_save_travel/[early_save_travel]
-| Steam Workshop公開Mod
-
-| {counter:index}
-| Radial Skill Menu
-| link:radial_skill_menu/[radial_skill_menu]
-| Steam Workshop公開Mod
-
-| {counter:index}
-| Elemental Icons for Alloy & Action Lists
-| link:elemental_list_icons/[elemental_list_icons]
-| Steam Workshop公開Mod
+| {counter:index} | Replaces JP font with Mgen+              | link:japanese_font_mgenplus/README.adoc[japanese_font_mgenplus]
+| {counter:index} | Auto Sort Menus                          | link:sort_menus/[sort_menus]
+| {counter:index} | JP Extra Localize                        | link:custom_localization/README.adoc[custom_localization]
+| {counter:index} | Findings Read Status                     | link:findings_read_status/[findings_read_status]
+| {counter:index} | Early Save Travel                        | link:early_save_travel/[early_save_travel]
+| {counter:index} | Radial Skill Menu                        | link:radial_skill_menu/[radial_skill_menu]
+| {counter:index} | Elemental Icons for Alloy & Action Lists | link:elemental_list_icons/[elemental_list_icons]
 |===
 
 == ライセンス

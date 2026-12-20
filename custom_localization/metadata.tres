@@ -6,7 +6,7 @@
 script = ExtResource( 1 )
 id = "custom_localization"
 author = "fatal_errorjp"
-description = "jp extra localize"
+description = "JP Extra Localize"
 version_string = "1.0"
 modified_files = [  ]
 modified_dirs = [  ]
