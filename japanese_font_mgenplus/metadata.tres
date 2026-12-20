@@ -6,8 +6,8 @@
 script = ExtResource( 1 )
 id = "japanese_font_mgenplus"
 author = "fatal_errorjp"
-description = "Replaces JP font with Mgen+."
-version_string = "1.1"
+description = "Replaces JP font with Mgen+"
+version_string = "1.5"
 modified_files = [  ]
 modified_dirs = [ "res://assets/tres/fonts" ]
 translations = [  ]
