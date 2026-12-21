@@ -1,0 +1,149 @@
+[gd_scene load_steps=6 format=2]
+
+[ext_resource path="res://assets/tres/fonts/lana_pixel.tres" type="DynamicFont" id=1]
+
+[sub_resource type="StyleBoxFlat" id=2]
+bg_color = Color( 0.9, 0.94, 1, 0.72 )
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color( 1, 1, 1, 1 )
+corner_radius_top_left = 1
+corner_radius_top_right = 1
+corner_radius_bottom_right = 1
+corner_radius_bottom_left = 1
+
+[sub_resource type="StyleBoxFlat" id=1]
+bg_color = Color( 1, 1, 1, 0.14 )
+
+[sub_resource type="Theme" id=3]
+VScrollBar/styles/grabber = SubResource( 2 )
+VScrollBar/styles/grabber_highlight = SubResource( 2 )
+VScrollBar/styles/grabber_pressed = SubResource( 2 )
+VScrollBar/styles/scroll = SubResource( 1 )
+
+[sub_resource type="StyleBoxFlat" id=4]
+content_margin_left = 4.0
+content_margin_right = 4.0
+content_margin_top = 2.0
+content_margin_bottom = 2.0
+bg_color = Color( 0.05, 0.06, 0.09, 0.14 )
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color( 1, 1, 1, 1 )
+
+[node name="ModListView" type="Control"]
+pause_mode = 2
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="ModTableCenter" type="HBoxContainer" parent="."]
+pause_mode = 2
+anchor_right = 1.0
+anchor_bottom = 1.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 1
+
+[node name="ModTableScroll" type="ScrollContainer" parent="ModTableCenter"]
+pause_mode = 2
+margin_right = 341.0
+margin_bottom = 192.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = SubResource( 3 )
+scroll_horizontal_enabled = false
+
+[node name="TableMargin" type="MarginContainer" parent="ModTableCenter/ModTableScroll"]
+margin_right = 341.0
+margin_bottom = 34.0
+size_flags_horizontal = 3
+custom_constants/margin_right = 10
+
+[node name="OuterVBox" type="VBoxContainer" parent="ModTableCenter/ModTableScroll/TableMargin"]
+margin_right = 331.0
+margin_bottom = 34.0
+size_flags_horizontal = 3
+custom_constants/separation = 7
+
+[node name="TemplateAuthorSection" type="VBoxContainer" parent="ModTableCenter/ModTableScroll/TableMargin/OuterVBox"]
+margin_right = 331.0
+margin_bottom = 34.0
+size_flags_horizontal = 3
+custom_constants/separation = 2
+
+[node name="HeaderLabel" type="Label" parent="ModTableCenter/ModTableScroll/TableMargin/OuterVBox/TemplateAuthorSection"]
+margin_right = 331.0
+margin_bottom = 14.0
+custom_fonts/font = ExtResource( 1 )
+text = "Author: preview_author"
+
+[node name="RowsVBox" type="VBoxContainer" parent="ModTableCenter/ModTableScroll/TableMargin/OuterVBox/TemplateAuthorSection"]
+margin_top = 16.0
+margin_right = 331.0
+margin_bottom = 34.0
+size_flags_horizontal = 3
+custom_constants/separation = 0
+
+[node name="TemplateRow" type="HBoxContainer" parent="ModTableCenter/ModTableScroll/TableMargin/OuterVBox/TemplateAuthorSection/RowsVBox"]
+margin_right = 331.0
+margin_bottom = 18.0
+size_flags_horizontal = 3
+custom_constants/separation = 0
+
+[node name="CellId" type="PanelContainer" parent="ModTableCenter/ModTableScroll/TableMargin/OuterVBox/TemplateAuthorSection/RowsVBox/TemplateRow"]
+margin_right = 110.0
+margin_bottom = 18.0
+rect_min_size = Vector2( 110, 0 )
+size_flags_horizontal = 3
+custom_styles/panel = SubResource( 4 )
+
+[node name="CellLabel" type="Label" parent="ModTableCenter/ModTableScroll/TableMargin/OuterVBox/TemplateAuthorSection/RowsVBox/TemplateRow/CellId"]
+margin_left = 4.0
+margin_top = 2.0
+margin_right = 106.0
+margin_bottom = 16.0
+size_flags_horizontal = 3
+custom_fonts/font = ExtResource( 1 )
+text = "preview_mod_id"
+autowrap = true
+
+[node name="CellVersion" type="PanelContainer" parent="ModTableCenter/ModTableScroll/TableMargin/OuterVBox/TemplateAuthorSection/RowsVBox/TemplateRow"]
+margin_left = 110.0
+margin_right = 154.0
+margin_bottom = 18.0
+rect_min_size = Vector2( 44, 0 )
+custom_styles/panel = SubResource( 4 )
+
+[node name="CellLabel" type="Label" parent="ModTableCenter/ModTableScroll/TableMargin/OuterVBox/TemplateAuthorSection/RowsVBox/TemplateRow/CellVersion"]
+margin_left = 4.0
+margin_top = 2.0
+margin_right = 40.0
+margin_bottom = 16.0
+size_flags_horizontal = 3
+custom_fonts/font = ExtResource( 1 )
+text = "1.0.0"
+
+[node name="CellDesc" type="PanelContainer" parent="ModTableCenter/ModTableScroll/TableMargin/OuterVBox/TemplateAuthorSection/RowsVBox/TemplateRow"]
+margin_left = 154.0
+margin_right = 331.0
+margin_bottom = 18.0
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.6
+custom_styles/panel = SubResource( 4 )
+
+[node name="CellLabel" type="Label" parent="ModTableCenter/ModTableScroll/TableMargin/OuterVBox/TemplateAuthorSection/RowsVBox/TemplateRow/CellDesc"]
+margin_left = 4.0
+margin_top = 2.0
+margin_right = 173.0
+margin_bottom = 16.0
+size_flags_horizontal = 3
+custom_fonts/font = ExtResource( 1 )
+text = "Preview description"
+autowrap = true

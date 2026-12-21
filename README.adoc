@@ -24,6 +24,7 @@ Steam Workshop公開Modの最新版は、以下のページからサブスクラ
 | {counter:index} | Early Save Travel                        | link:early_save_travel/[early_save_travel]
 | {counter:index} | Radial Skill Menu                        | link:radial_skill_menu/[radial_skill_menu]
 | {counter:index} | Elemental Icons for Alloy & Action Lists | link:elemental_list_icons/[elemental_list_icons]
+| {counter:index} | Custom Mod List                          | link:custom_mod_list/[custom_mod_list]
 |===
 
 == ライセンス
