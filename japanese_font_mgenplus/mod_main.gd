@@ -23,14 +23,29 @@ func _init() -> void:
 func _replace_fonts() -> void:
 	for path in TRES_PATHS:
 		# すでにメモリにキャッシュされている既存のリソースを取得する
-		var cached_font = ResourceLoader.load(path, "DynamicFont")
+		var cached_font := ResourceLoader.load(path, "DynamicFont")
 		# mod用のリソースを取得する
-		var mod_font = ResourceLoader.load(path, "DynamicFont", true)
-		
+		var mod_font := ResourceLoader.load(path, "DynamicFont", true)
+		if cached_font == null or mod_font == null:
+			continue
+
 		cached_font.font_data = mod_font.font_data
 		cached_font.size = mod_font.size
 		cached_font.extra_spacing_top = mod_font.extra_spacing_top
 		cached_font.extra_spacing_bottom = mod_font.extra_spacing_bottom
+		_sync_fallbacks(cached_font, mod_font)
+
+## DynamicFontのフォールバック配列をMod側の定義に合わせる
+func _sync_fallbacks(target: DynamicFont, source: DynamicFont) -> void:
+	var target_count := target.get_fallback_count()
+	for i in range(target_count - 1, -1, -1):
+		target.remove_fallback(i)
+
+	var source_count := source.get_fallback_count()
+	for i in range(source_count):
+		var fb := source.get_fallback(i)
+		if fb != null:
+			target.add_fallback(fb)
 
 ## GC対策のため、常駐スクリプトをroot直下のNodeとして追加する
 func _attach_resident_node(script_path: String, node_name: String) -> void:
