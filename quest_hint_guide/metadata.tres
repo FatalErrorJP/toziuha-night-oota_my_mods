@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=2]
+
+[ext_resource path="res://mods/quest_hint_guide/mod_main.gd" type="Script" id=1]
+
+[resource]
+script = ExtResource( 1 )
+id = "quest_hint_guide"
+author = "fatal_errorjp"
+description = "Quest Hint Guide"
+version_string = "1.1"
+modified_files = [  ]
+modified_dirs = [  ]
+translations = [  ]

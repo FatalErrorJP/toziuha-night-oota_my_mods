@@ -25,6 +25,7 @@ Steam Workshop公開Modの最新版は、以下のページからサブスクラ
 | {counter:index} | Radial Skill Menu                        | link:radial_skill_menu/[radial_skill_menu]
 | {counter:index} | Elemental Icons for Alloy & Action Lists | link:elemental_list_icons/[elemental_list_icons]
 | {counter:index} | Custom Mod List                          | link:custom_mod_list/[custom_mod_list]
+| {counter:index} | Quest Hint Guide                         | link:quest_hint_guide/[quest_hint_guide]
 |===
 
 == ライセンス

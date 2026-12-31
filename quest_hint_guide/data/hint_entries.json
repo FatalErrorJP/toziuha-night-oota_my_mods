@@ -1,0 +1,1369 @@
+[
+	{
+		"id": "prologue_event_1",
+		"map_cell": [-1, -11],
+		"show_conditions": [
+			{
+				"type": "flag",
+				"name": "prologue_finished",
+				"expected": false
+			}
+		],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "eva_1st_dialog",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "prologue_event_2",
+		"map_cell": [18, -12],
+		"show_conditions": [
+			{
+				"type": "flag",
+				"name": "prologue_finished",
+				"expected": false
+			}
+		],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "xandria_talked_with_atreu_grijayla",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "prologue_event_3",
+		"map_cell": [24, -1],
+		"show_conditions": [
+			{
+				"type": "flag",
+				"name": "prologue_finished",
+				"expected": false
+			}
+		],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "prologue_finished",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "talk_rachel",
+		"map_cell": [-18, 0],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "rachel_ec_improv_introduction",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "buy_magic_medallion",
+		"map_cell": [-21, 0],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "key_object",
+				"name": "MAGIC_MEDALLION",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "rescue_margaret",
+		"map_cell": [-53, -3],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "margaret_rescued",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "eldralis_station",
+		"map_cell": [-45, 2],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "visited_room",
+				"room": "eldralis_station",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "boss_plasmoid",
+		"map_cell": [-33, 4],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "defeated_boss_plasmoid",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "ec_ability_slide",
+		"map_cell": [-28, 1],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "ec_ability",
+				"name": "SLIDE",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "margaret_pos_rescue_talk1",
+		"map_cell": [-23, -1],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "margaret_pos_rescue_talk1",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "alessa_talk_office1",
+		"map_cell": [-18, -4],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "alessa_talk_office1",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "buy_nacatamal",
+		"map_cell": [-17, -4],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "nacatamal_bought",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "give_nacatamal_rachel",
+		"map_cell": [-18, 0],
+		"show_conditions": [
+			{
+				"type": "inventory",
+				"name": "NACATAMAL",
+				"expected": true
+			},
+			{
+				"type": "inventory",
+				"name": "COFEE",
+				"expected": true
+			},
+			{
+				"type": "inventory",
+				"name": "PAN",
+				"expected": true
+			}
+		],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "rachel_nacatamal_received",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "start_train_event",
+		"map_cell": [-24, -1],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "train_event1_start",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "end_train_event",
+		"map_cell": [17, 10],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "train_event_finished",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "ec_ability_amphibious_breathing",
+		"map_cell": [9, 17],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "ec_ability",
+				"name": "AMPHIBIOUS_BREATHING",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "eldralis_elisia_meet",
+		"map_cell": [-30, 2],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "eldralis_elisia_meet",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "stralsund_entered",
+		"map_cell": [-25, 2],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "stralsund_entered",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "ec_action_ferrum_ascia",
+		"map_cell": [-18, 10],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "ec_action",
+				"name": "FERRUM_ASCIA",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "ec_action_lux_pilar",
+		"map_cell": [-22, 9],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "ec_action",
+				"name": "LUX_PILAR",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "stralsund_station",
+		"map_cell": [-11, 18],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "visited_room",
+				"room": "stralsund34",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "stralsund_clue_1",
+		"map_cell": [-10, 15],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "key_object",
+				"name": "MEDALLION_O",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "stralsund_clue_2",
+		"map_cell": [-10, 14],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "key_object",
+				"name": "BRONZE_KEY",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "help_anacleto",
+		"map_cell": [-59, 3],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "anacleto-eldralis42",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "eldralis_silver_key",
+		"map_cell": [-66, 9],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "key_object",
+				"name": "SILVER_KEY",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "tahuatepetl_station",
+		"map_cell": [-68, 14],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "visited_room",
+				"room": "tahua22",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "tahua27_event",
+		"map_cell": [-47, 20],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "tahua27_event",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "ec_action_congelatio",
+		"map_cell": [-55, 18],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "ec_action",
+				"name": "CONGELATIO",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "ec_ability_blade_whip",
+		"map_cell": [-6, -2],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "ec_ability",
+				"name": "BLADE_WHIP",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "margaret_meet_lab_neuman",
+		"map_cell": [0, -7],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "margaret-meet-lab-neuman",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "neuman_puzzle",
+		"map_cell": [-3, -7],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "93891da4-e57b-4f0d-9755-81aead491c6e_item_inventory_obtained",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "ec_ability_double_jump",
+		"map_cell": [7, 4],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "ec_ability",
+				"name": "DOUBLE_JUMP",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "grijayla_station",
+		"map_cell": [35, -8],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "visited_room",
+				"room": "grijayla_32b",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "eztilia34_event_finished",
+		"map_cell": [32, -20],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "eztilia34_event_finished",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "eztilia_prismdisperse",
+		"map_cell": [32, -20],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "key_object",
+				"name": "PRISMDISPERSE",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "anacleto_eztilia32",
+		"map_cell": [5, -18],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "anacleto-eztilia32",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "eztilia_station",
+		"map_cell": [8, -22],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "visited_room",
+				"room": "eztilia_station",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "ec_ability_wall_slide",
+		"map_cell": [-34, 15],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "ec_ability",
+				"name": "WALL_SLIDE",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "anicetohelpdertahua32",
+		"map_cell": [-35, 13],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "anicetohelpdertahua32",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "aura_rescue_room_boss_defeated",
+		"map_cell": [-26, 18],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "aura_rescue_room_boss_defeated",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "birstall_1st_talk_evelyn",
+		"map_cell": [-18, -6],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "birstall_1st_talk_evelyn",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "birstall_skull_key",
+		"map_cell": [-26, -6],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "key_object",
+				"name": "SKULLKEY",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "ec_ability_air_kick",
+		"map_cell": [-36, -2],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "ec_ability",
+				"name": "AIR_KICK",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "ec_ability_aerial_dash",
+		"map_cell": [-40, -4],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "ec_ability",
+				"name": "AERIAL_DASH",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "ec_ability_swing",
+		"map_cell": [15, -33],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "ec_ability",
+				"name": "SWING",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "eztilia_boss_medallion_n",
+		"map_cell": [15, -37],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "key_object",
+				"name": "MEDALLION_N",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "eztilia_2nd_talk_kalev",
+		"map_cell": [12, -18],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "eztilia_2nd_talk_kalev",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "alloy_c",
+		"map_cell": [-40, 5],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "alloy",
+				"name": "C",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "ec_action_lux_tenebris",
+		"map_cell": [-18, 0],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "ec_action",
+				"name": "LUX_TENEBRIS",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "aura_cats_accepted_rescue",
+		"map_cell": [-21, 0],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "aura_cats_accepted_rescue",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "grijayla_cat_0",
+		"map_cell": [8, -6],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "sophiacat0",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "grijayla_cat_1",
+		"map_cell": [-2, -12],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "sophiacat1",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "grijayla_cat_2",
+		"map_cell": [11, -4],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "sophiacat2",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "grijayla_50_medallion_h",
+		"map_cell": [3, 3],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "key_object",
+				"name": "MEDALLION_H",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "aura_cats_rescue_rewarded",
+		"map_cell": [-21, 0],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "aura_cats_rescue_rewarded",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "aridiah_elisia_entry",
+		"map_cell": [7, 13],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "sealed_door_opened_elisia_entry",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "aridiah_medallion_si",
+		"map_cell": [2, 6],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "key_object",
+				"name": "MEDALLION_SI",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "tahua_talk_isabel",
+		"map_cell": [-45, 14],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "isabeltalkeddirian",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "tahua_boss_dirian",
+		"map_cell": [-44, 9],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "defeated_boss_dirian",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "ixquic_circuit_event",
+		"map_cell": [-35, 10],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "ixquic-circuit-event",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "tahua_boss_medallion_s",
+		"map_cell": [-44, 9],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "key_object",
+				"name": "MEDALLION_S",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "eztilia30_event_rachel",
+		"map_cell": [6, -24],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "eztilia30eventrachel",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "ec_action_contrarius_gravitas",
+		"map_cell": [-13, -22],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "ec_action",
+				"name": "CONTRARIUS_GRAVITAS",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "abbey21",
+		"map_cell": [-30, -25],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "visited_room",
+				"room": "abbey21",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "clock5",
+		"map_cell": [-12,9],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "visited_room",
+				"room": "clock5",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "find_damaged_gas_mask",
+		"map_cell": [-14, 3],
+		"show_conditions": [
+			{
+				"type": "equipment",
+				"name": "GASMASKSULFUR",
+				"expected": false
+			}
+		],
+		"clear_conditions": [
+			{
+				"type": "inventory",
+				"name": "GASMASKBROKEN",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "defeated_cavendish",
+		"map_cell": [-14,0],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "defeated_cavendish",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "alessa_talk_birstall",
+		"map_cell": [-18, -4],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "talked_w_alessa_about_birstall",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "repair_gas_mask",
+		"map_cell": [-23, 0],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "equipment",
+				"name": "GASMASKSULFUR",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "birstall_medallion_cl",
+		"map_cell": [-20, -22],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "key_object",
+				"name": "MEDALLION_CL",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "birstall_nana_letter",
+		"map_cell": [-12, -20],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "note",
+				"name": "NANALETTER",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "jade_key_aridiah",
+		"map_cell": [12, 13],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "d4a9ea22-2ab6-4282-b7dd-f5d232c69fd3_item_inventory_obtained",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "jade_key_stralsund",
+		"map_cell": [-22, 15],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "b21943ce-0b61-4a5d-8053-ec8f3c494377_item_inventory_obtained",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "jade_key_tahua",
+		"map_cell": [-51, 10],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "14012632-e9ea-4baf-969e-53d25f447896_item_inventory_obtained",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "jade_key_eztilia",
+		"map_cell": [12, -36],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "569296e8-dbfd-41a5-bd7f-0655677bb508_item_inventory_obtained",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "jade_key_abbey",
+		"map_cell": [-30, -25],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "c5063695-07b1-4f48-bd39-1a1fbd5d0949_item_inventory_obtained",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "craft_dagerroplate",
+		"map_cell": [-23, 0],
+		"show_conditions": [
+			{
+				"type": "flag",
+				"name": "bird_photos_rewarded",
+				"expected": false
+			},
+			{
+				"type": "any",
+				"conditions": [
+					{
+						"type": "inventory",
+						"name": "FOTOGRAPHY_A",
+						"expected": false
+					},
+					{
+						"type": "inventory",
+						"name": "FOTOGRAPHY_B",
+						"expected": false
+					},
+					{
+						"type": "inventory",
+						"name": "FOTOGRAPHY_C",
+						"expected": false
+					},
+					{
+						"type": "inventory",
+						"name": "FOTOGRAPHY_D",
+						"expected": false
+					},
+					{
+						"type": "inventory",
+						"name": "FOTOGRAPHY_E",
+						"expected": false
+					}
+				]
+			}
+		],
+		"clear_conditions": [
+			{
+				"type": "inventory",
+				"name": "DAGERROPLATE",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "bird_guardabarranco",
+		"map_cell": [-35, 14],
+		"show_conditions": [
+			{
+				"type": "flag",
+				"name": "bird_photos_rewarded",
+				"expected": false
+			}
+		],
+		"clear_conditions": [
+			{
+				"type": "inventory",
+				"name": "FOTOGRAPHY_A",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "bird_torogoz",
+		"map_cell": [-37, 12],
+		"show_conditions": [
+			{
+				"type": "flag",
+				"name": "bird_photos_rewarded",
+				"expected": false
+			}
+		],
+		"clear_conditions": [
+			{
+				"type": "inventory",
+				"name": "FOTOGRAPHY_C",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "bird_quetzal",
+		"map_cell": [-45, -5],
+		"show_conditions": [
+			{
+				"type": "flag",
+				"name": "bird_photos_rewarded",
+				"expected": false
+			}
+		],
+		"clear_conditions": [
+			{
+				"type": "inventory",
+				"name": "FOTOGRAPHY_B",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "bird_yiguiro",
+		"map_cell": [25, 3],
+		"show_conditions": [
+			{
+				"type": "flag",
+				"name": "bird_photos_rewarded",
+				"expected": false
+			}
+		],
+		"clear_conditions": [
+			{
+				"type": "inventory",
+				"name": "FOTOGRAPHY_E",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "bird_guacamaya",
+		"map_cell": [-19, -9],
+		"show_conditions": [
+			{
+				"type": "flag",
+				"name": "bird_photos_rewarded",
+				"expected": false
+			}
+		],
+		"clear_conditions": [
+			{
+				"type": "inventory",
+				"name": "FOTOGRAPHY_D",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "bird_photos_rewarded",
+		"map_cell": [12, -18],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "bird_photos_rewarded",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "heisenberg_helped",
+		"map_cell": [-26, -3],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "heisenber-helped",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "plague_info_get",
+		"map_cell": [-28, -3],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "plague_info_get",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "birstall_rat_sample",
+		"map_cell": [-35, -13],
+		"show_conditions": [
+			{
+				"type": "inventory",
+				"name": "TEST_TUBE",
+				"expected": true
+			}
+		],
+		"clear_conditions": [
+			{
+				"type": "key_object",
+				"name": "RATSAMPLE",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "birstall_problem_resolved",
+		"map_cell": [-18, -6],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "birstall_problem_resolved",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "abbey_boss_phase1",
+		"map_cell": [-18, -36],
+		"show_conditions": [
+			{
+				"type": "achievement",
+				"name": "ach18",
+				"expected": false
+			},
+			{
+				"type": "flag",
+				"name": "defeated_boss_death",
+				"expected": false
+			}
+		],
+		"clear_conditions": [
+			{
+				"type": "achievement",
+				"name": "ach18",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "abbey_boss_isaac",
+		"map_cell": [-18, -36],
+		"show_conditions": [
+			{
+				"type": "achievement",
+				"name": "ach18",
+				"expected": true
+			}
+		],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "defeated_boss_death",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "abbey_boss_johannes_ed2",
+		"map_cell": [-9, -42],
+		"show_conditions": [
+			{
+				"type": "achievement",
+				"name": "ach20",
+				"expected": false
+			},
+			{
+				"type": "flag",
+				"name": "defeated_boss_johannes_transformed",
+				"expected": false
+			}
+		],
+		"clear_conditions": [
+			{
+				"type": "achievement",
+				"name": "ach20",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "abbey_dirian_letter",
+		"map_cell": [-11, -41],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "note",
+				"name": "DIRIANLETTER",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "abbey_lechatnoir",
+		"map_cell": [-17, -30],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "lechatnoir",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "abbey_boss_gold_key",
+		"map_cell": [-6, -36],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "key_object",
+				"name": "GOLD_KEY",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "abbey_boss_johannes_ed3",
+		"map_cell": [-9, -42],
+		"show_conditions": [
+			{
+				"type": "achievement",
+				"name": "ach20",
+				"expected": true
+			},
+			{
+				"type": "achievement",
+				"name": "ach22",
+				"expected": false
+			},
+			{
+				"type": "flag",
+				"name": "defeated_boss_johannes_transformed",
+				"expected": false
+			}
+		],
+		"clear_conditions": [
+			{
+				"type": "achievement",
+				"name": "ach22",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "tahua_calaverafruit",
+		"map_cell": [-37,13],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "calaverafruit",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "abbey_boss_johannes_true",
+		"map_cell": [-9, -42],
+		"show_conditions": [
+			{
+				"type": "achievement",
+				"name": "ach20",
+				"expected": true
+			},
+			{
+				"type": "achievement",
+				"name": "ach22",
+				"expected": true
+			}
+		],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "defeated_boss_johannes_transformed",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "tahua_get_calaverafruit",
+		"map_cell": [-36, 15],
+		"show_conditions": [
+			{
+				"type": "flag",
+				"name": "ixquic_tribute_completed",
+				"expected": false
+			}
+		],
+		"clear_conditions": [
+			{
+				"type": "inventory",
+				"name": "CALAVERAFRUIT",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "aridiah_ixquic_tribute",
+		"map_cell": [2, 6],
+		"show_conditions": [
+			{
+				"type": "inventory",
+				"name": "CALAVERAFRUIT",
+				"expected": true
+			}
+		],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "ixquic_tribute_completed",
+				"expected": true
+			}
+		]
+	},
+	{
+		"id": "amerithia_pre_ahalcana",
+		"map_cell": [-10, -6],
+		"show_conditions": [],
+		"clear_conditions": [
+			{
+				"type": "flag",
+				"name": "secret_ending_reached",
+				"expected": true
+			}
+		]
+	}
+]

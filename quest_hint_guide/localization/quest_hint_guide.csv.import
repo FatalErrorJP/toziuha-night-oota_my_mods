@@ -1,0 +1,16 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+
+[deps]
+
+files=[ "res://mods/quest_hint_guide/localization/quest_hint_guide.en.translation", "res://mods/quest_hint_guide/localization/quest_hint_guide.ja.translation" ]
+
+source_file="res://mods/quest_hint_guide/localization/quest_hint_guide.csv"
+dest_files=[ "res://mods/quest_hint_guide/localization/quest_hint_guide.en.translation", "res://mods/quest_hint_guide/localization/quest_hint_guide.ja.translation" ]
+
+[params]
+
+compress=true
+delimiter=0

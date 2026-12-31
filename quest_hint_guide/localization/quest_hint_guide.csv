@@ -1,0 +1,205 @@
+keys,en,ja
+QHG_SHELF_PROMPT,Show quest hints (next objective) on the map?,マップ上に攻略のヒント(次の目標)を表示しますか？
+QHG_CHOICE_YES,Yes,はい
+QHG_CHOICE_NO,No,いいえ
+QHG_HINT_ENABLED,Quest hints enabled.,マップ上のヒント表示：有効
+QHG_HINT_DISABLED,Quest hints disabled.,マップ上のヒント表示：無効
+QHG_OBJECTIVE_CHANGED,Objective completed. Showing the next objective.,目標が達成されました。新しい目標を表示します。
+QHG_HINT_PROLOGUE-EVENT-1_TITLE,Find the Cause of the Attack,襲撃の原因を突き止める
+QHG_HINT_PROLOGUE-EVENT-1_DESC,Head deeper through the demon horde.,悪魔の群れを抜け、街の奥へ向かう
+QHG_HINT_PROLOGUE-EVENT-2_TITLE,Track Down Eva,エヴァの行方を追う
+QHG_HINT_PROLOGUE-EVENT-2_DESC,Follow Eva and head deeper inside.,エヴァを追い、さらに奥へ進む
+QHG_HINT_PROLOGUE-EVENT-3_TITLE,Return to the Surface,地上へ戻る
+QHG_HINT_PROLOGUE-EVENT-3_DESC,Find a way to shatter the Calcite.,方解石を砕く手段を探し、脱出する
+QHG_HINT_TALK-RACHEL_TITLE,Talk to Rachel,レイチェルと話す
+QHG_HINT_TALK-RACHEL_DESC,Rachel may be in the library garden.,レイチェルは図書館の庭園にいる
+QHG_HINT_BUY-MAGIC-MEDALLION_TITLE,Prepare to Explore,探索の準備を整える
+QHG_HINT_BUY-MAGIC-MEDALLION_DESC,Buy a new Magic Medallion at the store.,錬金術商会で魔法のメダルを購入する
+QHG_HINT_RESCUE-MARGARET_TITLE,Clear the Forest Demons,森の悪魔を掃討する
+QHG_HINT_RESCUE-MARGARET_DESC,Demons seem to gather deep in the woods.,森の奥に悪魔が集まっているようだ
+QHG_HINT_ELDRALIS-STATION_TITLE,Head to Eldralis Station,エルドラリス駅へ向かう
+QHG_HINT_ELDRALIS-STATION_DESC,Find the station to travel by train.,駅を見つければ列車で移動できる
+QHG_HINT_BOSS-PLASMOID_TITLE,Defeat the Threat Ahead,森の奥の脅威を退ける
+QHG_HINT_BOSS-PLASMOID_DESC,A powerful aura looms. Prepare to fight.,強力な気配がする。万全の状態で臨もう
+QHG_HINT_EC-ABILITY-SLIDE_TITLE,Find the Hidden Circuit,森の奥のサーキットを探す
+QHG_HINT_EC-ABILITY-SLIDE_DESC,A circuit is hidden deep in the woods.,森の奥にサーキットが隠されているようだ
+QHG_HINT_MARGARET-POS-RESCUE-TALK1_TITLE,Talk to Margaret,マーガレットと話す
+QHG_HINT_MARGARET-POS-RESCUE-TALK1_DESC,Margaret seems to have something to say.,マーガレットが何か用があるようだ
+QHG_HINT_ALESSA-TALK-OFFICE1_TITLE,Visit Director Alessa,アレッサ局長の元へ向かう
+QHG_HINT_ALESSA-TALK-OFFICE1_DESC,Can't ignore a summons from the boss.,面倒だが、上司の呼び出しは無視できない
+QHG_HINT_BUY-NACATAMAL_TITLE,Buy a Nacatamal,ナカタマルを購入する
+QHG_HINT_BUY-NACATAMAL_DESC,Get the dish Rachel asked you to buy.,レイチェルから頼まれた料理を買いに行こう
+QHG_HINT_GIVE-NACATAMAL-RACHEL_TITLE,Deliver Food to Rachel,レイチェルに料理を届ける
+QHG_HINT_GIVE-NACATAMAL-RACHEL_DESC,Bring the requested items to Rachel.,頼まれた品が揃った。レイチェルに渡そう
+QHG_HINT_START-TRAIN-EVENT_TITLE,Head to Amerithia Station,アメルシアの駅へ向かう
+QHG_HINT_START-TRAIN-EVENT_DESC,The station is west of Amerithia.,駅はアメルシアの西側にある
+QHG_HINT_END-TRAIN-EVENT_TITLE,Save the Train,列車の危機を回避する
+QHG_HINT_END-TRAIN-EVENT_DESC,Push ahead and eliminate the threat.,車両の奥へ進み、列車を襲う脅威を排除する
+QHG_HINT_EC-ABILITY-AMPHIBIOUS-BREATHING_TITLE,Find the Desert Circuit,砂漠のサーキットを探す
+QHG_HINT_EC-ABILITY-AMPHIBIOUS-BREATHING_DESC,A circuit is hidden in the desert.,砂漠にサーキットが隠されているようだ
+QHG_HINT_ELDRALIS-ELISIA-MEET_TITLE,Check the Ominous Scene,不穏な気配の元へ向かう
+QHG_HINT_ELDRALIS-ELISIA-MEET_DESC,Suspicious figures gather in the woods.,森の奥に怪しい集団が集まっているようだ
+QHG_HINT_STRALSUND-ENTERED_TITLE,Head to Stralsund,シュトラールソンドへ向かう
+QHG_HINT_STRALSUND-ENTERED_DESC,Search the ruined city for clues.,廃墟となった街で手がかりを探そう
+QHG_HINT_EC-ACTION-FERRUM-ASCIA_TITLE,Find the Ruins Circuit,遺跡のサーキットを探す
+QHG_HINT_EC-ACTION-FERRUM-ASCIA_DESC,A circuit is hidden in the ruins.,遺跡にサーキットが隠されているようだ
+QHG_HINT_EC-ACTION-LUX-PILAR_TITLE,Find the Haunted Circuit,幽霊の潜む部屋のサーキット
+QHG_HINT_EC-ACTION-LUX-PILAR_DESC,Spirits seem weak to fire and light.,霊的な存在は炎や光に弱いようだ
+QHG_HINT_STRALSUND-STATION_TITLE,Head to Stralsund Ruins Station,シュトラールソンド遺跡の駅へ向かう
+QHG_HINT_STRALSUND-STATION_DESC,Find the station to travel by train.,駅を見つければ列車で移動できる
+QHG_HINT_STRALSUND-CLUE-1_TITLE,Head Deep into Stralsund Ruins,シュトラールソンド遺跡の奥地へ
+QHG_HINT_STRALSUND-CLUE-1_DESC,Search for useful clues deep inside.,奥地で手がかりになる情報を探そう
+QHG_HINT_STRALSUND-CLUE-2_TITLE,Head Deep into Stralsund Ruins,シュトラールソンド遺跡の奥地へ
+QHG_HINT_STRALSUND-CLUE-2_DESC,Look for clues to proceed further.,奥地で先へ進む手がかりを探そう
+QHG_HINT_HELP-ANACLETO_TITLE,Assist the Stranded Merchant,困っている商人を助ける
+QHG_HINT_HELP-ANACLETO_DESC,A merchant seems stranded on the road.,立ち往生している商人がいるようだ
+QHG_HINT_ELDRALIS-SILVER-KEY_TITLE,Find the Sunken Item,海底に沈むアイテムを探す
+QHG_HINT_ELDRALIS-SILVER-KEY_DESC,Look for clues to proceed further.,奥地で先へ進む手がかりを探そう
+QHG_HINT_TAHUATEPETL-STATION_TITLE,Head to Tahuatepetl Islets Station,タハウアテペトル諸島の駅へ向かう
+QHG_HINT_TAHUATEPETL-STATION_DESC,Find the station to travel by train.,駅を見つければ列車で移動できる
+QHG_HINT_TAHUA27-EVENT_TITLE,Search for Clues Below,海の底で手がかりを探す
+QHG_HINT_TAHUA27-EVENT_DESC,A clue may lie on the seabed.,海底に何か手がかりがありそうだ
+QHG_HINT_EC-ACTION-CONGELATIO_TITLE,Find the Seabed Circuit,海底のサーキットを探す
+QHG_HINT_EC-ACTION-CONGELATIO_DESC,A circuit is hidden on the seabed.,海の底にサーキットが隠されているようだ
+QHG_HINT_EC-ABILITY-BLADE-WHIP_TITLE,Find the Hidden Forest Circuit,森の隠れたサーキットを探す
+QHG_HINT_EC-ABILITY-BLADE-WHIP_DESC,An ominous aura lingers. Stay alert.,不穏な気配がする。警戒して臨もう
+QHG_HINT_MARGARET-MEET-LAB-NEUMAN_TITLE,Search the Northwest District,街の北西部を調べる
+QHG_HINT_MARGARET-MEET-LAB-NEUMAN_DESC,Learn why Grijayla was attacked.,グリジャイラ襲撃の理由を北西部で探ろう
+QHG_HINT_NEUMAN-PUZZLE_TITLE,Get Past the Barrier,障壁の先へ進む
+QHG_HINT_NEUMAN-PUZZLE_DESC,Find a way past the barrier in the lab.,奥を阻む障壁を解除する手段を探そう
+QHG_HINT_EC-ABILITY-DOUBLE-JUMP_TITLE,Find the Cave Circuit,地下洞窟のサーキットを探す
+QHG_HINT_EC-ABILITY-DOUBLE-JUMP_DESC,A circuit is hidden underground.,地下にサーキットが隠されているようだ
+QHG_HINT_GRIJAYLA-STATION_TITLE,Find Grijayla Station,グリジャイラの駅を探す
+QHG_HINT_GRIJAYLA-STATION_DESC,Find the station to travel by train.,駅を見つければ列車で移動できる
+QHG_HINT_EZTILIA34-EVENT-FINISHED_TITLE,Check Ahead of the Attack,襲撃の起きた先を調べる
+QHG_HINT_EZTILIA34-EVENT-FINISHED_DESC,Fallen alchemists lie ahead. Stay alert.,倒れた錬金術師がいる。警戒して進もう
+QHG_HINT_EZTILIA-PRISMDISPERSE_TITLE,Look for Any Remaining Clues,残された手がかりを探す
+QHG_HINT_EZTILIA-PRISMDISPERSE_DESC,Something may still be left behind.,何か残っているかもしれない。調べ直そう
+QHG_HINT_ANACLETO-EZTILIA32_TITLE,Assist the Stranded Merchant,困っている商人を助ける
+QHG_HINT_ANACLETO-EZTILIA32_DESC,A merchant seems stranded on the road.,立ち往生している商人がいるようだ
+QHG_HINT_EZTILIA-STATION_TITLE,Find Eztilia Station,エズティリアの駅を探す
+QHG_HINT_EZTILIA-STATION_DESC,Find the station to travel by train.,駅を見つければ列車で移動できる
+QHG_HINT_EC-ABILITY-WALL-SLIDE_TITLE,Find the Circuit in the Ruins,遺跡の奥のサーキットを探す
+QHG_HINT_EC-ABILITY-WALL-SLIDE_DESC,It lies past the ruins' gear mechanism.,歯車の機構を動かした先にあるようだ
+QHG_HINT_ANICETOHELPDERTAHUA32_TITLE,Assist the Stranded Merchant,困っている商人を助ける
+QHG_HINT_ANICETOHELPDERTAHUA32_DESC,A merchant seems stranded on the road.,立ち往生している商人がいるようだ
+QHG_HINT_AURA-RESCUE-ROOM-BOSS-DEFEATED_TITLE,Check the Ominous Scene,不穏な気配の元へ向かう
+QHG_HINT_AURA-RESCUE-ROOM-BOSS-DEFEATED_DESC,A gruesome sight awaits. Stay alert.,異様な光景が広がっている。警戒して進もう
+QHG_HINT_BIRSTALL-1ST-TALK-EVELYN_TITLE,Find the Fog-Shrouded Town,霧に覆われた街を探す
+QHG_HINT_BIRSTALL-1ST-TALK-EVELYN_DESC,Search the misty town for clues.,霧に包まれた街で手がかりを探そう
+QHG_HINT_BIRSTALL-SKULL-KEY_TITLE,Push Deeper Into the Foggy Town,霧の街の奥へ踏み込む
+QHG_HINT_BIRSTALL-SKULL-KEY_DESC,'Don't go' really means 'go on.',「行くな」は「行け」という意味だ
+QHG_HINT_EC-ABILITY-AIR-KICK_TITLE,Find the Hidden Circuit,森の奥のサーキットを探す
+QHG_HINT_EC-ABILITY-AIR-KICK_DESC,A circuit is hidden deep in the woods.,森の奥にサーキットが隠されているようだ
+QHG_HINT_EC-ABILITY-AERIAL-DASH_TITLE,Find the Hidden Circuit,森の奥のサーキットを探す
+QHG_HINT_EC-ABILITY-AERIAL-DASH_DESC,A circuit is hidden deep in the woods.,森の奥にサーキットが隠されているようだ
+QHG_HINT_EC-ABILITY-SWING_TITLE,Find the Mountain Circuit,雪山のサーキットを探す
+QHG_HINT_EC-ABILITY-SWING_DESC,A circuit is hidden in the mountains.,雪山にサーキットが隠されているようだ
+QHG_HINT_EZTILIA-BOSS-MEDALLION-N_TITLE,To the Peak of Mt. Eztilia,エズティリア山の山頂へ
+QHG_HINT_EZTILIA-BOSS-MEDALLION-N_DESC,Defeat Sheal at the summit.,山頂でシールを討伐しよう
+QHG_HINT_EZTILIA-2ND-TALK-KALEV_TITLE,Visit Kalev After Defeating Sheal,カレフに会いに行く
+QHG_HINT_EZTILIA-2ND-TALK-KALEV_DESC,Return to Eztilia after defeating Sheal.,シールを倒した。エズティリアの街へ戻ろう
+QHG_HINT_ALLOY-C_TITLE,Find the Hidden Element,森の奥の元素を探す
+QHG_HINT_ALLOY-C_DESC,An element is hidden in the woods.,森の奥に元素が隠されているようだ
+QHG_HINT_EC-ACTION-LUX-TENEBRIS_TITLE,Have Rachel Upgrade a Circuit,サーキットを改良してもらう
+QHG_HINT_EC-ACTION-LUX-TENEBRIS_DESC,Learn a way to illuminate the darkness.,レイチェルから暗闇を照らす術を得よう
+QHG_HINT_AURA-CATS-ACCEPTED-RESCUE_TITLE,Speak with Aura at the Shop,錬金術商会のオーラに話しかける
+QHG_HINT_AURA-CATS-ACCEPTED-RESCUE_DESC,Aura seems to want to ask for a favor.,オーラに何か相談したいことがあるようだ
+QHG_HINT_GRIJAYLA-CAT-0_TITLE,Rescue Aura's Cat in Grijayla,グリジャイラの猫を救出する
+QHG_HINT_GRIJAYLA-CAT-0_DESC,Rescue Aura's lost cat.,はぐれたオーラの猫を保護しよう
+QHG_HINT_GRIJAYLA-CAT-1_TITLE,Rescue Aura's Cat in Grijayla,グリジャイラの猫を救出する
+QHG_HINT_GRIJAYLA-CAT-1_DESC,Rescue Aura's lost cat.,はぐれたオーラの猫を保護しよう
+QHG_HINT_GRIJAYLA-CAT-2_TITLE,Rescue Aura's Cat in Grijayla,グリジャイラの猫を救出する
+QHG_HINT_GRIJAYLA-CAT-2_DESC,Rescue Aura's lost cat.,はぐれたオーラの猫を保護しよう
+QHG_HINT_GRIJAYLA-50-MEDALLION-H_TITLE,Search the Cave for Clues,洞窟の奥で手がかりを探す
+QHG_HINT_GRIJAYLA-50-MEDALLION-H_DESC,A clue may lie inside the cave.,洞窟に何か手がかりがありそうだ
+QHG_HINT_AURA-CATS-RESCUE-REWARDED_TITLE,Report Back to Aura,猫の捜索結果を報告する
+QHG_HINT_AURA-CATS-RESCUE-REWARDED_DESC,3 cats found. Report back to Aura.,猫を3匹捕まえた。オーラに報告しよう
+QHG_HINT_ARIDIAH-ELISIA-ENTRY_TITLE,Explore the Aridiah Ruins,アリディア砂漠の遺跡を調査する
+QHG_HINT_ARIDIAH-ELISIA-ENTRY_DESC,Investigate the old ruins in Aridiah.,砂漠にある古い遺跡を調べてみよう
+QHG_HINT_ARIDIAH-MEDALLION-SI_TITLE,Search Desert Ruins for Clues,砂漠の遺跡の奥で手がかりを探す
+QHG_HINT_ARIDIAH-MEDALLION-SI_DESC,A clue may lie in the desert ruins.,砂漠の遺跡に何か手がかりがありそうだ
+QHG_HINT_TAHUA-TALK-ISABEL_TITLE,Head to the Volcano Entrance,火山の入り口へ向かう
+QHG_HINT_TAHUA-TALK-ISABEL_DESC,Someone is waiting by the volcano.,火山の入り口で誰かが待っているようだ
+QHG_HINT_TAHUA-BOSS-DIRIAN_TITLE,Fight Dirian at the Crater,火山の火口でディリアンと戦う
+QHG_HINT_TAHUA-BOSS-DIRIAN_DESC,Defeat Dirian at the volcano crater.,火山の火口にいるディリアンを倒そう
+QHG_HINT_IXQUIC-CIRCUIT-EVENT_TITLE,Claim the Blessing of Ixquic,イクスクィクの加護を手に入れる
+QHG_HINT_IXQUIC-CIRCUIT-EVENT_DESC,Hurry before Johannes takes it away.,ヨハネスに奪われる前に急いで向かおう
+QHG_HINT_TAHUA-BOSS-MEDALLION-S_TITLE,Return to Dirian,ディリアンの元へ戻る
+QHG_HINT_TAHUA-BOSS-MEDALLION-S_DESC,Go back to check on Dirian.,ディリアンの無事を確かめに戻ろう
+QHG_HINT_EZTILIA30-EVENT-RACHEL_TITLE,Head to Athos Abbey,アトス修道院へ向かう
+QHG_HINT_EZTILIA30-EVENT-RACHEL_DESC,The seal seems gone. Head to the Abbey.,封印が解けたようだ。修道院へ向かおう
+QHG_HINT_EC-ACTION-CONTRARIUS-GRAVITAS_TITLE,Find the Circuit in Athos Abbey,アトス修道院のサーキットを探す
+QHG_HINT_EC-ACTION-CONTRARIUS-GRAVITAS_DESC,A circuit is hidden in Athos Abbey.,修道院にサーキットが隠されているようだ
+QHG_HINT_ABBEY21_TITLE,Reach Deep Athos Abbey,アトス修道院の奥地へ進む
+QHG_HINT_ABBEY21_DESC,Unlock fast travel deep in the Abbey.,奥地でファストトラベルを解放しよう
+QHG_HINT_CLOCK5_TITLE,Enter the Clock Tower,時計塔に侵入する
+QHG_HINT_CLOCK5_DESC,Use the Abbey's circuit to get inside.,修道院のサーキットで侵入できそうだ
+QHG_HINT_FIND-DAMAGED-GAS-MASK_TITLE,Search the Clock Tower for Clues,時計塔の奥で手がかりを探す
+QHG_HINT_FIND-DAMAGED-GAS-MASK_DESC,A clue may lie deep in the clock tower.,時計塔の奥に何か手がかりがありそうだ
+QHG_HINT_DEFEATED-CAVENDISH_TITLE,Explore Deep in the Clock Tower,時計塔の奥地を探索する
+QHG_HINT_DEFEATED-CAVENDISH_DESC,There may be a clue deep inside.,奥地に何か手がかりがありそうだ
+QHG_HINT_ALESSA-TALK-BIRSTALL_TITLE,Report on Birstall,ビルストールの件を報告する
+QHG_HINT_ALESSA-TALK-BIRSTALL_DESC,Tell Director Alessa about Birstall.,アレッサ局長に街の状況を伝えよう
+QHG_HINT_REPAIR-GAS-MASK_TITLE,Have the Gas Mask Repaired,ガスマスクを修理してもらう
+QHG_HINT_REPAIR-GAS-MASK_DESC,Ask Margaret to repair the gas mask.,マーガレットにガスマスク修理を頼もう
+QHG_HINT_BIRSTALL-MEDALLION-CL_TITLE,Explore the Foggy Town,霧に覆われた街を探索する
+QHG_HINT_BIRSTALL-MEDALLION-CL_DESC,A clue may lie deep in the town.,奥地に何か手がかりがありそうだ
+QHG_HINT_BIRSTALL-NANA-LETTER_TITLE,Explore the Foggy Town,霧に覆われた街を探索する
+QHG_HINT_BIRSTALL-NANA-LETTER_DESC,A clue may lie deep in the town.,奥地に何か手がかりがありそうだ
+QHG_HINT_JADE-KEY-ARIDIAH_TITLE,Explore the Desert,砂漠を探索する
+QHG_HINT_JADE-KEY-ARIDIAH_DESC,Search for a clue to move forward.,先へ進む手がかりを探そう
+QHG_HINT_JADE-KEY-STRALSUND_TITLE,Explore the Ruins,遺跡を探索する
+QHG_HINT_JADE-KEY-STRALSUND_DESC,Search for a clue to move forward.,先へ進む手がかりを探そう
+QHG_HINT_JADE-KEY-TAHUA_TITLE,Explore the Volcano,火山を探索する
+QHG_HINT_JADE-KEY-TAHUA_DESC,Search for a clue to move forward.,先へ進む手がかりを探そう
+QHG_HINT_JADE-KEY-EZTILIA_TITLE,Explore the Snowy Mountain,雪山を探索する
+QHG_HINT_JADE-KEY-EZTILIA_DESC,Search for a clue to move forward.,先へ進む手がかりを探そう
+QHG_HINT_JADE-KEY-ABBEY_TITLE,Explore the Abbey,修道院を探索する
+QHG_HINT_JADE-KEY-ABBEY_DESC,Search for a clue to move forward.,先へ進む手がかりを探そう
+QHG_HINT_CRAFT-DAGERROPLATE_TITLE,Craft the Daguerreotype Plate,銀板写真のプレートを錬成する
+QHG_HINT_CRAFT-DAGERROPLATE_DESC,Ask Margaret to craft the photo plate.,マーガレットにプレートの錬成を頼もう
+QHG_HINT_BIRD-GUARDABARRANCO_TITLE,Take a Photo of the Guardabarranco,グアルダバランコの写真を撮る
+QHG_HINT_BIRD-GUARDABARRANCO_DESC,Take the photo requested by Kalev.,カレフから頼まれた写真を撮ろう
+QHG_HINT_BIRD-TOROGOZ_TITLE,Take a Photo of the Torogoz,トロゴズの写真を撮る
+QHG_HINT_BIRD-TOROGOZ_DESC,This bird only appears after 18:00.,この鳥は18時以降にしか現れないようだ
+QHG_HINT_BIRD-QUETZAL_TITLE,Take a Photo of the Quetzal,ケツァールの写真を撮る
+QHG_HINT_BIRD-QUETZAL_DESC,Take the photo requested by Kalev.,カレフから頼まれた写真を撮ろう
+QHG_HINT_BIRD-YIGUIRO_TITLE,Take a Photo of the Yigüirro,イグイーロの写真を撮る
+QHG_HINT_BIRD-YIGUIRO_DESC,Take the photo requested by Kalev.,カレフから頼まれた写真を撮ろう
+QHG_HINT_BIRD-GUACAMAYA_TITLE,Take a Photo of the Guacamaya,グアカマヤの写真を撮る
+QHG_HINT_BIRD-GUACAMAYA_DESC,Take the photo requested by Kalev.,カレフから頼まれた写真を撮ろう
+QHG_HINT_BIRD-PHOTOS-REWARDED_TITLE,Report to Kalev,カレフに報告する
+QHG_HINT_BIRD-PHOTOS-REWARDED_DESC,You took all the photos Kalev asked for.,全ての写真を撮り終えた。渡しに行こう
+QHG_HINT_HEISENBERG-HELPED_TITLE,Visit Dr. Heisenberg,ハイゼンベルク博士を訪ねる
+QHG_HINT_HEISENBERG-HELPED_DESC,Give him the aminomethane compound.,アミノメタン化合物を博士に渡そう
+QHG_HINT_PLAGUE-INFO-GET_TITLE,Investigate the Foggy Town Curse,霧の街の呪いを調査する
+QHG_HINT_PLAGUE-INFO-GET_DESC,Look up the symptoms at the library.,図書館で症状と一致する病を探そう
+QHG_HINT_BIRSTALL-RAT-SAMPLE_TITLE,Get a Rat Sample in the Foggy Town,霧の街でネズミの検体を集める
+QHG_HINT_BIRSTALL-RAT-SAMPLE_DESC,Confirm whether it is the Black Death.,黒死病かどうか確かめる証拠を得よう
+QHG_HINT_BIRSTALL-PROBLEM-RESOLVED_TITLE,Report to Evelyn,イヴリンに報告する
+QHG_HINT_BIRSTALL-PROBLEM-RESOLVED_DESC,"Tell Evelyn it's a disease, not a curse.",呪いではなく病気だったと伝えよう
+QHG_HINT_ABBEY-BOSS-PHASE1_TITLE,Investigate Upper Athos Abbey,アトス修道院の上層を調査する
+QHG_HINT_ABBEY-BOSS-PHASE1_DESC,A powerful aura looms. Prepare to fight.,強力な気配がする。万全の状態で臨もう
+QHG_HINT_ABBEY-BOSS-ISAAC_TITLE,Stop Isaac,アイザックを止めろ
+QHG_HINT_ABBEY-BOSS-ISAAC_DESC,A clue is hidden in Nana's Letter.,ナナの手紙にヒントが隠されている
+QHG_HINT_ABBEY-BOSS-JOHANNES-ED2_TITLE,Defeat Johannes,ヨハネスを倒す
+QHG_HINT_ABBEY-BOSS-JOHANNES-ED2_DESC,Defeat Johannes for revenge.,復讐のためにヨハネスを倒そう
+QHG_HINT_ABBEY-DIRIAN-LETTER_TITLE,Investigate Upper Athos Abbey,アトス修道院の上層を調査する
+QHG_HINT_ABBEY-DIRIAN-LETTER_DESC,Search for a clue to move forward.,先へ進む手がかりを探そう
+QHG_HINT_ABBEY-LECHATNOIR_TITLE,Kneel Before the Hidden Witch,隠された魔女の前で跪く
+QHG_HINT_ABBEY-LECHATNOIR_DESC,Kneel as the letter says; it may work.,手紙の通り跪けば何か起こるかもしれない
+QHG_HINT_ABBEY-BOSS-GOLD-KEY_TITLE,Investigate Upper Athos Abbey,アトス修道院の上層を調査する
+QHG_HINT_ABBEY-BOSS-GOLD-KEY_DESC,A powerful aura looms. Prepare to fight.,強力な気配がする。万全の状態で臨もう
+QHG_HINT_TAHUA-CALAVERAFRUIT_TITLE,Explore Tahuatepetl Islets,タハウアテペトル諸島を探索する
+QHG_HINT_TAHUA-CALAVERAFRUIT_DESC,Play the marimba to find a hidden path.,マリンバを演奏して隠された道の先へ進もう
+QHG_HINT_ABBEY-BOSS-JOHANNES-ED3_TITLE,Defeat Johannes,ヨハネスを倒す
+QHG_HINT_ABBEY-BOSS-JOHANNES-ED3_DESC,Defeat Johannes for justice.,正義のためにヨハネスを倒そう
+QHG_HINT_ABBEY-BOSS-JOHANNES-TRUE_TITLE,Defeat Johannes,ヨハネスを倒す
+QHG_HINT_ABBEY-BOSS-JOHANNES-TRUE_DESC,Defeat Johannes to save the world.,世界を救うためにヨハネスを倒そう
+QHG_HINT_TAHUA-GET-CALAVERAFRUIT_TITLE,Find an Offering for the Goddess,女神に捧げる供物を探す
+QHG_HINT_TAHUA-GET-CALAVERAFRUIT_DESC,Hit the eerie tree to drop its fruit.,不気味な樹を叩けば実が落ちるかもしれない
+QHG_HINT_ARIDIAH-IXQUIC-TRIBUTE_TITLE,Make an Offering to the Goddess,女神に供物を捧げる
+QHG_HINT_ARIDIAH-IXQUIC-TRIBUTE_DESC,Offer a Calavera fruit to the statue.,女神像にカラベラの果実を捧げよう
+QHG_HINT_AMERITHIA-PRE-AHALCANA_TITLE,Head to Ahalcaná,アハルカナの元へ向かう
+QHG_HINT_AMERITHIA-PRE-AHALCANA_DESC,"Defeat Ahalcaná, one of the Toziuha.",トジウハの一柱、アハルカナを討伐しよう
