@@ -28,6 +28,7 @@ Steam Workshop公開Modの最新版は、以下のページからサブスクラ
 | {counter:index} | Quest Hint Guide                         | link:quest_hint_guide/[quest_hint_guide]
 | {counter:index} | Rebalanced Poison & Curse                | link:rebalanced_poison_curse/[rebalanced_poison_curse]
 | {counter:index} | Improved Whip Swing                      | link:improved_swing/[improved_swing]
+| {counter:index} | Show Enemy Status Overlay                | link:show_enemy_status_overlay/[show_enemy_status_overlay]
 |===
 
 == ライセンス
