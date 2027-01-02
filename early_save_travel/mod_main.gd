@@ -7,5 +7,4 @@ func _init() -> void:
 	controller_node.name = "EarlySaveTravelNode"
 	controller_node.pause_mode = Node.PAUSE_MODE_PROCESS
 	controller_node.set_script(controller_script)
-	print("early_save_travel settings")
 	Engine.get_main_loop().root.call_deferred("add_child", controller_node)
