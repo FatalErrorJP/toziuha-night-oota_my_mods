@@ -2,7 +2,10 @@ extends Node
 
 const VENICE_FONT_PATH := "res://assets/fonts/venice_red_outline.fnt"
 const REPLACE_FONT_PATH := "res://assets/tres/fonts/venice_replace.tres"
-const AREA_TITLE_SCENE_PATH := "res://src/ui_elements/area_title.tscn"
+const OUTLINE_TITLE_SCENE_PATHS := [
+	"res://src/ui_elements/area_title.tscn",
+	"res://src/ui_elements/dramatic_title.tscn",
+]
 
 var _base_font: DynamicFont = null # 差し替え元のDynamicFont(Mgen+、赤縁取りあり)
 var _replace_font: DynamicFont = null # 複製した差し替え先のDynamicFont(Mgen+、縁取りなし)
@@ -24,7 +27,7 @@ func _ready() -> void:
 func _on_node_added(node: Node) -> void:
 	if not _uses_venice_font(node):
 		return
-	if _is_area_title_label(node):
+	if _is_outline_title_label(node):
 		node.add_font_override("font", _base_font)
 		node.material = null
 		return
@@ -43,9 +46,9 @@ func _uses_venice_font(node: Node) -> bool:
 	var font := ctrl.get_font("font")
 	return font != null and font.resource_path == VENICE_FONT_PATH
 
-## 対象ノードがAreaTitle直下のLabelかどうかを判定する
-func _is_area_title_label(node: Node) -> bool:
+## 対象ノードが赤縁取りを維持したいタイトルシーン直下のLabelかどうかを判定する
+func _is_outline_title_label(node: Node) -> bool:
 	if not (node is Label):
 		return false
 	var parent := node.get_parent()
-	return parent != null and parent.filename == AREA_TITLE_SCENE_PATH
+	return parent != null and parent.filename in OUTLINE_TITLE_SCENE_PATHS
